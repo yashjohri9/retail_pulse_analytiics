@@ -1,0 +1,3001 @@
+customer_id,signup_date,region,acquisition_channel
+C00001,2023-02-24,South,Organic Search
+C00002,2024-09-21,North,Organic Search
+C00003,2023-08-27,West,Organic Search
+C00004,2023-08-25,North,Paid Ads
+C00005,2024-06-02,East,Paid Ads
+C00006,2024-08-27,East,Organic Search
+C00007,2024-09-21,Central,Email
+C00008,2024-04-25,East,Social Media
+C00009,2023-08-29,North,Paid Ads
+C00010,2023-02-23,East,Paid Ads
+C00011,2024-05-10,West,Paid Ads
+C00012,2023-12-23,Central,Social Media
+C00013,2023-09-28,East,Organic Search
+C00014,2024-08-01,South,Organic Search
+C00015,2023-03-12,Central,Referral
+C00016,2023-11-11,North,Organic Search
+C00017,2023-01-08,West,Paid Ads
+C00018,2023-10-27,South,Referral
+C00019,2023-02-05,North,Social Media
+C00020,2023-03-17,South,Paid Ads
+C00021,2023-03-16,South,Social Media
+C00022,2024-02-19,West,Organic Search
+C00023,2024-04-20,Central,Social Media
+C00024,2024-01-08,South,Paid Ads
+C00025,2024-09-05,West,Referral
+C00026,2023-08-28,North,Email
+C00027,2023-07-02,East,Email
+C00028,2024-07-08,North,Email
+C00029,2023-05-23,Central,Paid Ads
+C00030,2024-09-06,West,Paid Ads
+C00031,2023-01-08,West,Paid Ads
+C00032,2024-09-10,West,Social Media
+C00033,2023-01-28,West,Referral
+C00034,2024-07-22,Central,Organic Search
+C00035,2023-12-03,West,Email
+C00036,2024-09-25,Central,Referral
+C00037,2023-02-17,East,Email
+C00038,2023-12-20,North,Referral
+C00039,2024-09-10,East,Organic Search
+C00040,2023-11-30,North,Organic Search
+C00041,2024-02-06,East,Organic Search
+C00042,2024-03-19,East,Organic Search
+C00043,2023-10-17,West,Social Media
+C00044,2024-02-05,North,Referral
+C00045,2024-01-08,North,Referral
+C00046,2024-07-28,East,Social Media
+C00047,2023-01-29,Central,Organic Search
+C00048,2023-06-29,South,Organic Search
+C00049,2024-08-29,East,Organic Search
+C00050,2024-07-21,West,Paid Ads
+C00051,2023-10-18,West,Paid Ads
+C00052,2024-01-31,South,Organic Search
+C00053,2023-06-26,South,Paid Ads
+C00054,2023-05-01,North,Organic Search
+C00055,2023-10-23,Central,Social Media
+C00056,2023-08-14,North,Paid Ads
+C00057,2024-01-08,South,Paid Ads
+C00058,2023-02-19,North,Paid Ads
+C00059,2024-09-13,South,Email
+C00060,2024-09-21,West,Organic Search
+C00061,2024-03-21,North,Paid Ads
+C00062,2023-12-09,North,Social Media
+C00063,2023-07-17,East,Paid Ads
+C00064,2024-06-03,North,Email
+C00065,2024-03-12,North,Paid Ads
+C00066,2023-04-14,West,Paid Ads
+C00067,2024-08-04,West,Organic Search
+C00068,2024-06-08,Central,Social Media
+C00069,2024-08-28,Central,Organic Search
+C00070,2024-04-08,West,Organic Search
+C00071,2024-01-27,North,Paid Ads
+C00072,2023-09-24,West,Paid Ads
+C00073,2024-08-18,West,Organic Search
+C00074,2024-07-06,West,Social Media
+C00075,2023-01-29,East,Social Media
+C00076,2023-01-17,South,Organic Search
+C00077,2023-08-29,West,Paid Ads
+C00078,2024-06-01,West,Social Media
+C00079,2024-09-21,Central,Paid Ads
+C00080,2023-04-06,North,Paid Ads
+C00081,2024-01-15,South,Paid Ads
+C00082,2023-09-01,North,Social Media
+C00083,2024-09-10,West,Email
+C00084,2024-06-21,North,Social Media
+C00085,2024-06-18,North,Organic Search
+C00086,2023-10-27,Central,Paid Ads
+C00087,2023-09-22,North,Referral
+C00088,2023-06-24,West,Organic Search
+C00089,2023-02-05,South,Email
+C00090,2024-07-05,West,Email
+C00091,2024-06-02,East,Organic Search
+C00092,2024-09-29,Central,Email
+C00093,2024-09-27,Central,Paid Ads
+C00094,2023-12-21,North,Referral
+C00095,2024-05-05,North,Paid Ads
+C00096,2024-08-25,South,Paid Ads
+C00097,2024-06-26,West,Social Media
+C00098,2023-06-07,Central,Social Media
+C00099,2023-10-15,East,Organic Search
+C00100,2023-03-24,West,Social Media
+C00101,2024-08-31,North,Organic Search
+C00102,2024-01-22,West,Paid Ads
+C00103,2023-05-26,Central,Paid Ads
+C00104,2024-03-04,South,Paid Ads
+C00105,2024-01-30,East,Paid Ads
+C00106,2023-08-17,North,Organic Search
+C00107,2023-03-14,East,Organic Search
+C00108,2024-03-04,East,Organic Search
+C00109,2023-11-28,North,Paid Ads
+C00110,2024-05-07,East,Email
+C00111,2023-11-28,South,Organic Search
+C00112,2024-06-27,East,Email
+C00113,2023-12-19,East,Social Media
+C00114,2023-12-24,North,Social Media
+C00115,2024-07-13,West,Social Media
+C00116,2023-09-15,West,Referral
+C00117,2023-03-27,South,Organic Search
+C00118,2023-01-19,North,Paid Ads
+C00119,2024-04-26,West,Social Media
+C00120,2024-01-31,Central,Social Media
+C00121,2024-03-25,South,Referral
+C00122,2023-05-16,South,Organic Search
+C00123,2023-03-29,North,Social Media
+C00124,2023-01-10,East,Paid Ads
+C00125,2023-08-12,North,Paid Ads
+C00126,2024-01-12,South,Paid Ads
+C00127,2023-09-08,West,Social Media
+C00128,2023-10-07,East,Referral
+C00129,2024-07-30,South,Paid Ads
+C00130,2023-08-11,East,Referral
+C00131,2023-11-24,East,Paid Ads
+C00132,2024-05-14,North,Organic Search
+C00133,2023-09-10,North,Organic Search
+C00134,2024-02-01,Central,Organic Search
+C00135,2024-07-04,North,Paid Ads
+C00136,2024-08-28,West,Paid Ads
+C00137,2023-04-04,Central,Social Media
+C00138,2024-08-14,South,Social Media
+C00139,2023-11-10,South,Organic Search
+C00140,2023-06-14,East,Organic Search
+C00141,2023-10-20,Central,Organic Search
+C00142,2024-09-17,Central,Paid Ads
+C00143,2023-11-11,West,Organic Search
+C00144,2023-07-29,North,Organic Search
+C00145,2024-02-09,West,Email
+C00146,2023-06-03,South,Referral
+C00147,2023-02-18,East,Organic Search
+C00148,2023-03-24,North,Paid Ads
+C00149,2023-03-23,North,Paid Ads
+C00150,2023-04-07,West,Referral
+C00151,2023-03-30,East,Paid Ads
+C00152,2024-02-13,South,Organic Search
+C00153,2023-04-27,South,Social Media
+C00154,2023-08-09,Central,Paid Ads
+C00155,2024-07-26,West,Organic Search
+C00156,2023-10-30,South,Paid Ads
+C00157,2024-03-01,North,Paid Ads
+C00158,2023-04-20,South,Paid Ads
+C00159,2023-05-03,Central,Organic Search
+C00160,2023-01-27,East,Paid Ads
+C00161,2023-04-18,East,Organic Search
+C00162,2023-06-27,East,Social Media
+C00163,2023-04-23,South,Organic Search
+C00164,2023-02-26,West,Organic Search
+C00165,2023-03-18,East,Social Media
+C00166,2023-10-21,North,Social Media
+C00167,2023-05-12,North,Referral
+C00168,2023-08-21,East,Paid Ads
+C00169,2023-11-18,Central,Organic Search
+C00170,2024-03-16,South,Social Media
+C00171,2023-01-26,Central,Social Media
+C00172,2024-05-25,West,Organic Search
+C00173,2024-02-05,South,Email
+C00174,2023-02-22,North,Organic Search
+C00175,2024-07-11,North,Email
+C00176,2024-08-10,West,Referral
+C00177,2023-02-08,North,Social Media
+C00178,2023-06-26,South,Email
+C00179,2024-05-29,East,Social Media
+C00180,2024-04-22,West,Organic Search
+C00181,2023-04-28,North,Paid Ads
+C00182,2023-05-14,South,Organic Search
+C00183,2023-08-25,East,Paid Ads
+C00184,2023-11-06,East,Social Media
+C00185,2024-01-30,West,Paid Ads
+C00186,2023-08-24,North,Paid Ads
+C00187,2023-10-23,West,Social Media
+C00188,2024-04-21,West,Referral
+C00189,2023-01-24,East,Organic Search
+C00190,2023-06-11,West,Paid Ads
+C00191,2024-03-31,South,Organic Search
+C00192,2024-07-25,North,Social Media
+C00193,2023-11-23,West,Organic Search
+C00194,2023-12-06,East,Social Media
+C00195,2023-03-10,West,Organic Search
+C00196,2023-10-13,South,Organic Search
+C00197,2023-12-06,Central,Email
+C00198,2023-06-04,East,Organic Search
+C00199,2023-06-21,North,Paid Ads
+C00200,2023-08-29,East,Organic Search
+C00201,2023-01-13,West,Paid Ads
+C00202,2023-07-25,West,Paid Ads
+C00203,2023-05-15,East,Paid Ads
+C00204,2023-07-28,Central,Organic Search
+C00205,2023-03-18,South,Paid Ads
+C00206,2024-07-22,South,Social Media
+C00207,2024-01-14,Central,Referral
+C00208,2024-03-09,Central,Paid Ads
+C00209,2024-05-18,West,Social Media
+C00210,2023-11-15,Central,Organic Search
+C00211,2023-02-25,North,Organic Search
+C00212,2023-12-09,Central,Organic Search
+C00213,2024-01-10,South,Organic Search
+C00214,2024-04-20,North,Organic Search
+C00215,2023-10-03,South,Paid Ads
+C00216,2023-03-23,South,Paid Ads
+C00217,2023-07-01,South,Email
+C00218,2023-08-20,South,Organic Search
+C00219,2024-02-17,North,Social Media
+C00220,2023-12-31,South,Referral
+C00221,2023-08-16,East,Paid Ads
+C00222,2024-09-21,East,Organic Search
+C00223,2024-01-22,South,Organic Search
+C00224,2023-06-01,West,Organic Search
+C00225,2023-03-06,Central,Paid Ads
+C00226,2023-04-08,West,Social Media
+C00227,2023-06-06,South,Organic Search
+C00228,2023-04-13,West,Organic Search
+C00229,2023-04-30,North,Social Media
+C00230,2023-07-01,North,Referral
+C00231,2023-04-21,South,Paid Ads
+C00232,2024-07-26,West,Social Media
+C00233,2023-02-21,South,Paid Ads
+C00234,2023-12-01,North,Organic Search
+C00235,2023-09-19,North,Paid Ads
+C00236,2024-09-18,Central,Paid Ads
+C00237,2023-03-13,West,Email
+C00238,2023-09-11,South,Organic Search
+C00239,2024-09-10,East,Paid Ads
+C00240,2024-07-06,East,Paid Ads
+C00241,2024-06-05,West,Paid Ads
+C00242,2023-06-14,South,Organic Search
+C00243,2023-04-20,Central,Paid Ads
+C00244,2024-03-02,South,Referral
+C00245,2024-08-15,West,Paid Ads
+C00246,2023-12-22,North,Paid Ads
+C00247,2023-12-31,South,Organic Search
+C00248,2023-06-28,South,Organic Search
+C00249,2024-05-05,East,Paid Ads
+C00250,2023-04-30,North,Referral
+C00251,2023-07-26,West,Email
+C00252,2023-09-29,North,Paid Ads
+C00253,2023-11-20,West,Paid Ads
+C00254,2023-06-04,West,Referral
+C00255,2023-03-15,East,Paid Ads
+C00256,2024-01-25,West,Paid Ads
+C00257,2023-07-04,West,Organic Search
+C00258,2024-01-06,South,Social Media
+C00259,2023-04-09,West,Paid Ads
+C00260,2023-11-03,South,Referral
+C00261,2023-12-06,East,Referral
+C00262,2023-02-03,West,Organic Search
+C00263,2023-08-03,South,Social Media
+C00264,2023-03-27,South,Referral
+C00265,2023-02-10,East,Paid Ads
+C00266,2024-09-23,West,Organic Search
+C00267,2023-07-25,Central,Organic Search
+C00268,2024-05-31,East,Paid Ads
+C00269,2023-06-12,West,Paid Ads
+C00270,2024-03-10,Central,Paid Ads
+C00271,2024-04-30,North,Organic Search
+C00272,2024-01-16,South,Referral
+C00273,2023-10-28,West,Organic Search
+C00274,2023-09-20,West,Organic Search
+C00275,2023-08-11,Central,Paid Ads
+C00276,2024-08-16,South,Paid Ads
+C00277,2024-06-13,North,Organic Search
+C00278,2024-09-07,East,Organic Search
+C00279,2023-03-21,South,Organic Search
+C00280,2024-04-11,South,Social Media
+C00281,2024-08-21,West,Social Media
+C00282,2023-04-26,North,Paid Ads
+C00283,2023-02-12,West,Social Media
+C00284,2024-04-17,East,Social Media
+C00285,2024-01-02,East,Organic Search
+C00286,2024-06-21,North,Email
+C00287,2023-03-31,South,Referral
+C00288,2024-05-22,North,Organic Search
+C00289,2023-05-09,Central,Organic Search
+C00290,2023-04-15,West,Organic Search
+C00291,2023-04-15,East,Organic Search
+C00292,2024-06-03,South,Social Media
+C00293,2024-02-29,Central,Paid Ads
+C00294,2023-11-30,South,Referral
+C00295,2023-08-17,North,Social Media
+C00296,2024-07-13,East,Social Media
+C00297,2023-09-08,Central,Social Media
+C00298,2024-06-04,North,Organic Search
+C00299,2023-10-08,South,Paid Ads
+C00300,2023-08-29,Central,Social Media
+C00301,2023-10-23,North,Organic Search
+C00302,2023-07-12,North,Organic Search
+C00303,2024-04-21,East,Referral
+C00304,2023-11-17,Central,Social Media
+C00305,2023-05-29,East,Organic Search
+C00306,2024-07-27,Central,Social Media
+C00307,2023-09-02,West,Referral
+C00308,2023-12-13,North,Paid Ads
+C00309,2024-08-01,Central,Organic Search
+C00310,2024-02-03,South,Email
+C00311,2023-03-16,South,Paid Ads
+C00312,2024-08-22,East,Organic Search
+C00313,2024-02-05,South,Paid Ads
+C00314,2023-08-02,North,Social Media
+C00315,2023-03-30,North,Organic Search
+C00316,2024-05-21,East,Organic Search
+C00317,2024-01-31,West,Organic Search
+C00318,2023-12-07,East,Email
+C00319,2024-07-24,Central,Organic Search
+C00320,2024-05-18,South,Paid Ads
+C00321,2023-04-07,South,Email
+C00322,2023-07-18,North,Organic Search
+C00323,2023-06-08,North,Email
+C00324,2024-04-19,South,Email
+C00325,2023-01-22,West,Referral
+C00326,2023-12-30,Central,Organic Search
+C00327,2024-05-01,Central,Social Media
+C00328,2024-07-13,South,Social Media
+C00329,2023-08-07,Central,Email
+C00330,2024-06-07,South,Organic Search
+C00331,2023-03-12,North,Social Media
+C00332,2024-06-24,Central,Paid Ads
+C00333,2023-03-23,West,Organic Search
+C00334,2023-09-11,North,Paid Ads
+C00335,2024-05-23,East,Referral
+C00336,2023-04-06,South,Paid Ads
+C00337,2023-05-27,West,Paid Ads
+C00338,2024-04-05,East,Email
+C00339,2024-04-04,Central,Paid Ads
+C00340,2024-02-14,North,Social Media
+C00341,2024-03-18,South,Paid Ads
+C00342,2023-12-13,East,Paid Ads
+C00343,2023-06-10,East,Social Media
+C00344,2023-08-09,South,Email
+C00345,2023-04-26,West,Paid Ads
+C00346,2024-08-02,Central,Social Media
+C00347,2024-01-08,Central,Organic Search
+C00348,2023-09-13,West,Organic Search
+C00349,2023-10-22,Central,Paid Ads
+C00350,2024-08-27,East,Organic Search
+C00351,2023-04-08,West,Organic Search
+C00352,2024-01-10,South,Paid Ads
+C00353,2023-11-19,South,Organic Search
+C00354,2024-01-26,South,Organic Search
+C00355,2023-01-12,East,Paid Ads
+C00356,2024-07-10,South,Paid Ads
+C00357,2024-08-17,Central,Email
+C00358,2023-12-27,South,Social Media
+C00359,2024-03-20,North,Paid Ads
+C00360,2024-08-11,East,Email
+C00361,2024-03-27,North,Referral
+C00362,2023-04-08,North,Organic Search
+C00363,2024-01-03,North,Organic Search
+C00364,2024-01-23,East,Social Media
+C00365,2023-09-28,East,Paid Ads
+C00366,2024-04-14,West,Referral
+C00367,2024-08-19,West,Social Media
+C00368,2024-08-13,East,Social Media
+C00369,2023-10-15,South,Email
+C00370,2023-03-14,South,Paid Ads
+C00371,2024-09-20,West,Organic Search
+C00372,2024-06-19,North,Referral
+C00373,2023-03-21,North,Organic Search
+C00374,2024-08-10,West,Social Media
+C00375,2024-07-08,East,Email
+C00376,2023-11-28,North,Social Media
+C00377,2024-01-13,South,Social Media
+C00378,2023-09-12,Central,Paid Ads
+C00379,2023-02-04,Central,Paid Ads
+C00380,2023-08-02,West,Paid Ads
+C00381,2024-05-27,East,Social Media
+C00382,2023-01-03,East,Social Media
+C00383,2023-08-01,Central,Social Media
+C00384,2023-09-12,Central,Organic Search
+C00385,2023-12-09,North,Paid Ads
+C00386,2024-08-09,West,Referral
+C00387,2023-08-09,North,Paid Ads
+C00388,2023-08-10,North,Paid Ads
+C00389,2024-04-15,West,Social Media
+C00390,2023-10-16,South,Social Media
+C00391,2023-05-24,Central,Paid Ads
+C00392,2023-10-16,North,Referral
+C00393,2023-03-31,East,Organic Search
+C00394,2023-04-23,Central,Email
+C00395,2023-11-14,Central,Organic Search
+C00396,2023-09-25,North,Organic Search
+C00397,2024-08-06,South,Referral
+C00398,2023-08-20,West,Organic Search
+C00399,2024-01-06,North,Social Media
+C00400,2024-02-08,Central,Referral
+C00401,2023-01-09,Central,Referral
+C00402,2024-02-28,North,Email
+C00403,2023-04-24,North,Organic Search
+C00404,2024-09-05,North,Social Media
+C00405,2023-04-05,Central,Organic Search
+C00406,2023-09-22,North,Paid Ads
+C00407,2023-02-24,South,Referral
+C00408,2024-09-28,East,Paid Ads
+C00409,2023-11-17,East,Social Media
+C00410,2024-01-15,North,Paid Ads
+C00411,2023-02-12,South,Social Media
+C00412,2024-04-23,Central,Email
+C00413,2023-05-14,Central,Organic Search
+C00414,2024-07-26,West,Paid Ads
+C00415,2023-05-11,North,Referral
+C00416,2023-05-02,South,Paid Ads
+C00417,2023-01-24,West,Organic Search
+C00418,2023-10-29,South,Paid Ads
+C00419,2023-12-27,Central,Paid Ads
+C00420,2023-02-11,West,Organic Search
+C00421,2024-05-09,North,Referral
+C00422,2023-10-17,Central,Paid Ads
+C00423,2023-12-01,Central,Email
+C00424,2023-10-09,North,Referral
+C00425,2023-09-13,East,Social Media
+C00426,2023-12-24,South,Organic Search
+C00427,2023-04-10,South,Paid Ads
+C00428,2023-04-27,North,Organic Search
+C00429,2024-07-03,East,Email
+C00430,2024-08-26,Central,Organic Search
+C00431,2023-08-27,East,Organic Search
+C00432,2023-06-22,North,Paid Ads
+C00433,2024-02-15,West,Organic Search
+C00434,2023-09-18,South,Organic Search
+C00435,2023-01-17,Central,Social Media
+C00436,2023-04-10,East,Organic Search
+C00437,2024-04-01,North,Organic Search
+C00438,2024-02-25,North,Paid Ads
+C00439,2023-01-18,West,Social Media
+C00440,2023-05-22,South,Paid Ads
+C00441,2023-05-28,West,Paid Ads
+C00442,2024-03-04,North,Paid Ads
+C00443,2023-01-13,South,Paid Ads
+C00444,2023-03-08,East,Email
+C00445,2024-05-25,Central,Organic Search
+C00446,2023-04-24,Central,Social Media
+C00447,2024-02-21,North,Referral
+C00448,2023-06-01,South,Referral
+C00449,2023-03-05,North,Organic Search
+C00450,2023-06-05,East,Organic Search
+C00451,2024-04-05,East,Social Media
+C00452,2024-06-29,Central,Organic Search
+C00453,2024-06-13,Central,Referral
+C00454,2023-09-11,South,Social Media
+C00455,2024-03-02,East,Social Media
+C00456,2023-05-11,Central,Organic Search
+C00457,2023-07-07,West,Social Media
+C00458,2024-07-25,North,Social Media
+C00459,2023-01-09,South,Referral
+C00460,2023-02-24,East,Organic Search
+C00461,2023-05-13,South,Organic Search
+C00462,2023-01-17,North,Paid Ads
+C00463,2023-04-26,North,Organic Search
+C00464,2024-01-07,West,Paid Ads
+C00465,2023-09-26,South,Email
+C00466,2024-07-23,North,Paid Ads
+C00467,2024-06-05,South,Referral
+C00468,2023-08-07,West,Organic Search
+C00469,2023-06-15,Central,Organic Search
+C00470,2023-08-31,East,Organic Search
+C00471,2024-01-12,South,Paid Ads
+C00472,2023-06-21,Central,Email
+C00473,2024-02-03,North,Organic Search
+C00474,2023-09-19,North,Social Media
+C00475,2023-12-19,South,Paid Ads
+C00476,2023-10-06,North,Email
+C00477,2023-07-07,South,Organic Search
+C00478,2024-08-28,Central,Organic Search
+C00479,2024-05-02,West,Organic Search
+C00480,2023-03-31,South,Paid Ads
+C00481,2024-07-08,Central,Organic Search
+C00482,2023-11-07,North,Referral
+C00483,2024-07-24,North,Social Media
+C00484,2024-05-25,East,Social Media
+C00485,2023-09-29,West,Paid Ads
+C00486,2023-01-15,North,Organic Search
+C00487,2023-06-21,South,Paid Ads
+C00488,2023-12-12,West,Email
+C00489,2024-02-09,West,Referral
+C00490,2023-06-14,West,Referral
+C00491,2023-03-30,South,Referral
+C00492,2024-06-16,North,Organic Search
+C00493,2024-09-20,East,Organic Search
+C00494,2023-12-02,North,Organic Search
+C00495,2023-04-20,Central,Paid Ads
+C00496,2023-06-23,East,Organic Search
+C00497,2023-01-12,South,Paid Ads
+C00498,2024-08-06,West,Social Media
+C00499,2023-03-17,East,Referral
+C00500,2024-01-03,South,Social Media
+C00501,2023-06-24,West,Email
+C00502,2023-12-20,Central,Organic Search
+C00503,2024-02-20,West,Organic Search
+C00504,2024-06-13,North,Social Media
+C00505,2023-05-12,East,Organic Search
+C00506,2023-01-08,West,Organic Search
+C00507,2023-03-29,North,Paid Ads
+C00508,2024-07-28,South,Organic Search
+C00509,2024-07-11,Central,Paid Ads
+C00510,2024-01-17,North,Paid Ads
+C00511,2024-01-19,West,Paid Ads
+C00512,2024-02-29,East,Social Media
+C00513,2023-04-22,East,Paid Ads
+C00514,2024-08-06,North,Organic Search
+C00515,2023-09-25,West,Organic Search
+C00516,2023-09-02,South,Paid Ads
+C00517,2023-11-28,East,Social Media
+C00518,2023-01-30,West,Social Media
+C00519,2023-04-17,West,Social Media
+C00520,2024-04-15,Central,Organic Search
+C00521,2023-02-22,East,Social Media
+C00522,2024-01-20,South,Paid Ads
+C00523,2023-06-06,Central,Paid Ads
+C00524,2023-09-06,West,Paid Ads
+C00525,2023-07-04,South,Paid Ads
+C00526,2023-08-15,North,Paid Ads
+C00527,2024-04-03,West,Social Media
+C00528,2023-07-09,South,Organic Search
+C00529,2023-12-28,West,Social Media
+C00530,2023-10-31,East,Organic Search
+C00531,2024-02-28,North,Organic Search
+C00532,2024-08-20,West,Email
+C00533,2024-04-12,North,Email
+C00534,2023-05-18,South,Organic Search
+C00535,2023-01-20,East,Paid Ads
+C00536,2023-06-17,East,Organic Search
+C00537,2024-01-15,West,Paid Ads
+C00538,2023-02-02,West,Referral
+C00539,2023-11-13,West,Email
+C00540,2024-01-16,North,Social Media
+C00541,2023-08-02,North,Paid Ads
+C00542,2024-05-06,East,Social Media
+C00543,2023-03-10,Central,Paid Ads
+C00544,2023-02-17,West,Email
+C00545,2024-04-09,West,Referral
+C00546,2023-11-13,South,Paid Ads
+C00547,2024-03-15,East,Paid Ads
+C00548,2023-10-05,East,Organic Search
+C00549,2023-06-07,North,Organic Search
+C00550,2024-06-06,North,Referral
+C00551,2024-05-25,Central,Paid Ads
+C00552,2024-03-19,South,Paid Ads
+C00553,2023-06-23,South,Paid Ads
+C00554,2024-01-12,North,Referral
+C00555,2023-08-19,Central,Organic Search
+C00556,2023-02-28,East,Referral
+C00557,2024-08-08,West,Referral
+C00558,2023-03-29,Central,Email
+C00559,2024-08-29,South,Paid Ads
+C00560,2023-10-12,West,Organic Search
+C00561,2023-04-29,North,Paid Ads
+C00562,2023-12-12,North,Paid Ads
+C00563,2024-07-10,West,Organic Search
+C00564,2024-04-12,West,Social Media
+C00565,2024-05-29,South,Paid Ads
+C00566,2024-02-25,South,Referral
+C00567,2024-03-17,East,Organic Search
+C00568,2024-06-25,North,Social Media
+C00569,2023-06-09,South,Social Media
+C00570,2023-11-09,North,Social Media
+C00571,2023-05-22,South,Referral
+C00572,2024-09-22,West,Social Media
+C00573,2024-08-25,South,Email
+C00574,2023-01-26,North,Paid Ads
+C00575,2024-03-26,East,Paid Ads
+C00576,2024-08-13,Central,Organic Search
+C00577,2023-04-26,South,Organic Search
+C00578,2023-12-29,North,Organic Search
+C00579,2024-08-07,South,Organic Search
+C00580,2023-01-22,West,Organic Search
+C00581,2024-03-20,East,Organic Search
+C00582,2023-07-09,West,Organic Search
+C00583,2024-08-12,Central,Email
+C00584,2024-09-11,West,Organic Search
+C00585,2024-08-25,West,Social Media
+C00586,2023-10-30,East,Organic Search
+C00587,2024-07-03,North,Email
+C00588,2024-06-22,Central,Referral
+C00589,2023-07-23,South,Social Media
+C00590,2024-06-12,North,Social Media
+C00591,2023-01-24,West,Organic Search
+C00592,2024-01-16,South,Email
+C00593,2023-05-27,East,Referral
+C00594,2023-03-18,East,Referral
+C00595,2023-02-19,East,Social Media
+C00596,2024-03-20,West,Paid Ads
+C00597,2023-08-05,South,Referral
+C00598,2024-04-07,East,Organic Search
+C00599,2023-02-11,East,Paid Ads
+C00600,2023-07-21,West,Organic Search
+C00601,2023-12-11,West,Email
+C00602,2024-05-19,South,Organic Search
+C00603,2023-07-23,West,Organic Search
+C00604,2024-02-04,North,Paid Ads
+C00605,2024-07-19,Central,Social Media
+C00606,2024-01-28,South,Social Media
+C00607,2023-05-29,West,Organic Search
+C00608,2023-01-16,North,Organic Search
+C00609,2024-07-09,North,Social Media
+C00610,2023-01-14,East,Email
+C00611,2024-07-12,Central,Referral
+C00612,2023-12-04,East,Paid Ads
+C00613,2024-08-22,Central,Email
+C00614,2024-05-24,East,Paid Ads
+C00615,2024-09-28,East,Paid Ads
+C00616,2023-08-12,North,Paid Ads
+C00617,2024-05-04,West,Paid Ads
+C00618,2023-09-14,South,Social Media
+C00619,2023-11-03,Central,Paid Ads
+C00620,2024-02-05,Central,Paid Ads
+C00621,2024-07-11,Central,Organic Search
+C00622,2024-09-19,East,Organic Search
+C00623,2024-05-05,West,Social Media
+C00624,2023-09-24,West,Organic Search
+C00625,2023-09-26,North,Organic Search
+C00626,2024-04-15,West,Social Media
+C00627,2023-06-02,North,Social Media
+C00628,2023-03-12,East,Social Media
+C00629,2023-08-15,North,Paid Ads
+C00630,2023-07-03,North,Referral
+C00631,2023-07-09,South,Email
+C00632,2023-05-30,East,Referral
+C00633,2023-01-27,West,Social Media
+C00634,2023-01-12,North,Paid Ads
+C00635,2024-09-22,East,Email
+C00636,2023-09-30,North,Organic Search
+C00637,2023-09-03,East,Organic Search
+C00638,2024-03-09,West,Paid Ads
+C00639,2023-05-20,East,Organic Search
+C00640,2024-08-29,West,Email
+C00641,2024-05-16,South,Social Media
+C00642,2023-02-27,West,Paid Ads
+C00643,2023-09-24,East,Social Media
+C00644,2024-07-14,East,Paid Ads
+C00645,2024-08-25,West,Organic Search
+C00646,2023-10-26,North,Social Media
+C00647,2024-01-27,West,Social Media
+C00648,2023-04-17,West,Paid Ads
+C00649,2024-09-24,South,Social Media
+C00650,2023-05-28,North,Organic Search
+C00651,2024-08-24,North,Organic Search
+C00652,2024-02-19,Central,Organic Search
+C00653,2024-01-23,West,Paid Ads
+C00654,2023-11-24,North,Referral
+C00655,2023-05-28,South,Referral
+C00656,2023-04-23,East,Paid Ads
+C00657,2023-05-21,West,Social Media
+C00658,2023-04-29,North,Social Media
+C00659,2024-05-12,South,Organic Search
+C00660,2023-08-12,Central,Organic Search
+C00661,2023-02-06,North,Email
+C00662,2024-09-10,North,Social Media
+C00663,2024-07-17,Central,Email
+C00664,2024-08-14,West,Paid Ads
+C00665,2024-09-26,South,Social Media
+C00666,2023-04-21,North,Organic Search
+C00667,2023-09-10,North,Organic Search
+C00668,2024-04-28,South,Paid Ads
+C00669,2024-03-20,Central,Paid Ads
+C00670,2023-04-09,South,Organic Search
+C00671,2024-06-04,West,Organic Search
+C00672,2023-05-24,Central,Organic Search
+C00673,2023-05-23,South,Social Media
+C00674,2023-12-09,North,Paid Ads
+C00675,2024-01-14,East,Organic Search
+C00676,2024-01-06,Central,Organic Search
+C00677,2023-02-28,West,Organic Search
+C00678,2024-07-13,North,Social Media
+C00679,2023-06-19,West,Organic Search
+C00680,2023-03-24,East,Social Media
+C00681,2024-07-21,Central,Organic Search
+C00682,2024-09-01,North,Organic Search
+C00683,2024-07-04,East,Referral
+C00684,2024-05-31,Central,Social Media
+C00685,2024-02-23,South,Organic Search
+C00686,2023-12-18,East,Referral
+C00687,2023-02-25,North,Paid Ads
+C00688,2023-09-18,South,Referral
+C00689,2023-08-26,South,Social Media
+C00690,2023-06-15,Central,Social Media
+C00691,2024-04-06,South,Email
+C00692,2023-11-13,East,Organic Search
+C00693,2023-02-21,West,Social Media
+C00694,2023-05-21,North,Paid Ads
+C00695,2024-03-11,East,Organic Search
+C00696,2023-02-18,West,Organic Search
+C00697,2024-06-27,Central,Organic Search
+C00698,2023-11-12,West,Social Media
+C00699,2023-11-03,West,Paid Ads
+C00700,2024-01-13,North,Paid Ads
+C00701,2024-06-10,Central,Organic Search
+C00702,2023-08-10,North,Paid Ads
+C00703,2024-03-08,West,Email
+C00704,2023-12-27,South,Paid Ads
+C00705,2023-06-20,Central,Social Media
+C00706,2024-07-14,West,Social Media
+C00707,2024-05-23,West,Referral
+C00708,2024-02-25,North,Paid Ads
+C00709,2024-06-26,East,Referral
+C00710,2024-07-07,West,Paid Ads
+C00711,2024-03-27,West,Referral
+C00712,2024-06-18,North,Organic Search
+C00713,2024-03-20,Central,Organic Search
+C00714,2024-03-09,Central,Organic Search
+C00715,2024-01-30,South,Referral
+C00716,2024-04-25,West,Paid Ads
+C00717,2023-04-12,East,Organic Search
+C00718,2024-07-15,East,Organic Search
+C00719,2024-07-10,South,Email
+C00720,2023-01-19,East,Referral
+C00721,2024-06-10,West,Paid Ads
+C00722,2023-03-24,South,Social Media
+C00723,2023-08-02,West,Paid Ads
+C00724,2024-04-19,West,Paid Ads
+C00725,2023-04-13,West,Email
+C00726,2024-06-05,North,Organic Search
+C00727,2024-06-14,Central,Paid Ads
+C00728,2023-11-20,East,Paid Ads
+C00729,2023-01-05,South,Paid Ads
+C00730,2023-07-03,South,Paid Ads
+C00731,2024-01-29,East,Paid Ads
+C00732,2024-09-17,Central,Organic Search
+C00733,2024-02-08,South,Paid Ads
+C00734,2023-06-15,West,Organic Search
+C00735,2024-02-09,North,Organic Search
+C00736,2023-12-11,East,Organic Search
+C00737,2024-05-12,Central,Social Media
+C00738,2023-03-10,West,Paid Ads
+C00739,2024-04-30,North,Social Media
+C00740,2023-12-12,East,Social Media
+C00741,2024-09-06,South,Social Media
+C00742,2023-08-07,South,Paid Ads
+C00743,2024-02-08,West,Paid Ads
+C00744,2024-08-17,West,Paid Ads
+C00745,2023-03-07,South,Social Media
+C00746,2024-08-20,Central,Paid Ads
+C00747,2024-03-14,East,Referral
+C00748,2023-02-13,South,Referral
+C00749,2023-07-12,East,Organic Search
+C00750,2024-03-27,West,Organic Search
+C00751,2023-02-12,East,Social Media
+C00752,2024-01-07,East,Paid Ads
+C00753,2023-08-09,East,Organic Search
+C00754,2024-02-01,North,Referral
+C00755,2023-01-30,West,Organic Search
+C00756,2024-07-10,East,Email
+C00757,2024-09-13,North,Social Media
+C00758,2024-09-10,West,Social Media
+C00759,2024-04-23,Central,Organic Search
+C00760,2023-03-24,Central,Organic Search
+C00761,2024-04-28,South,Paid Ads
+C00762,2023-01-16,North,Organic Search
+C00763,2023-01-15,East,Paid Ads
+C00764,2023-07-26,North,Paid Ads
+C00765,2023-11-08,Central,Organic Search
+C00766,2024-05-06,North,Organic Search
+C00767,2024-03-11,South,Referral
+C00768,2023-10-12,South,Organic Search
+C00769,2023-06-24,South,Organic Search
+C00770,2024-09-28,West,Social Media
+C00771,2023-09-29,East,Email
+C00772,2023-10-15,North,Paid Ads
+C00773,2023-04-15,South,Organic Search
+C00774,2024-05-22,East,Paid Ads
+C00775,2024-03-18,North,Email
+C00776,2023-05-21,West,Referral
+C00777,2023-02-22,East,Social Media
+C00778,2024-03-10,West,Paid Ads
+C00779,2024-02-22,Central,Paid Ads
+C00780,2023-06-24,Central,Organic Search
+C00781,2024-08-29,Central,Social Media
+C00782,2023-04-07,South,Social Media
+C00783,2023-10-03,North,Email
+C00784,2024-08-25,South,Organic Search
+C00785,2023-09-25,Central,Organic Search
+C00786,2024-02-12,Central,Paid Ads
+C00787,2023-09-11,Central,Social Media
+C00788,2023-06-24,North,Referral
+C00789,2024-09-19,Central,Organic Search
+C00790,2023-09-19,East,Organic Search
+C00791,2024-07-24,North,Paid Ads
+C00792,2023-05-27,East,Paid Ads
+C00793,2023-05-16,North,Referral
+C00794,2023-01-20,East,Paid Ads
+C00795,2024-02-20,South,Referral
+C00796,2023-08-24,East,Social Media
+C00797,2024-07-05,West,Social Media
+C00798,2023-10-29,Central,Paid Ads
+C00799,2024-09-09,West,Referral
+C00800,2023-04-29,East,Organic Search
+C00801,2024-07-08,West,Paid Ads
+C00802,2024-05-10,Central,Organic Search
+C00803,2024-05-06,North,Paid Ads
+C00804,2024-06-22,East,Paid Ads
+C00805,2024-04-30,South,Organic Search
+C00806,2024-02-04,North,Email
+C00807,2023-03-25,West,Organic Search
+C00808,2023-01-21,Central,Referral
+C00809,2024-08-10,North,Email
+C00810,2024-01-29,West,Organic Search
+C00811,2024-05-23,Central,Social Media
+C00812,2023-11-04,Central,Organic Search
+C00813,2023-03-16,South,Organic Search
+C00814,2023-03-21,Central,Paid Ads
+C00815,2024-03-13,South,Email
+C00816,2023-10-02,East,Organic Search
+C00817,2023-05-08,North,Social Media
+C00818,2023-11-10,North,Paid Ads
+C00819,2023-02-10,West,Referral
+C00820,2024-01-07,East,Organic Search
+C00821,2023-06-21,South,Social Media
+C00822,2024-05-23,North,Social Media
+C00823,2023-07-18,West,Social Media
+C00824,2023-10-18,North,Email
+C00825,2023-01-08,West,Referral
+C00826,2023-02-16,North,Organic Search
+C00827,2023-09-08,North,Paid Ads
+C00828,2023-11-03,South,Paid Ads
+C00829,2024-01-18,East,Paid Ads
+C00830,2023-07-06,South,Paid Ads
+C00831,2024-03-19,South,Paid Ads
+C00832,2024-07-02,Central,Paid Ads
+C00833,2024-05-12,West,Email
+C00834,2023-01-26,North,Organic Search
+C00835,2023-11-03,East,Email
+C00836,2023-03-08,Central,Paid Ads
+C00837,2023-06-04,South,Social Media
+C00838,2024-09-21,North,Referral
+C00839,2023-04-01,West,Paid Ads
+C00840,2023-11-15,West,Paid Ads
+C00841,2024-01-30,East,Paid Ads
+C00842,2024-03-24,North,Paid Ads
+C00843,2023-12-24,North,Email
+C00844,2023-01-07,West,Referral
+C00845,2023-07-28,North,Organic Search
+C00846,2023-11-27,East,Organic Search
+C00847,2023-02-26,East,Paid Ads
+C00848,2023-08-12,South,Organic Search
+C00849,2023-01-22,Central,Social Media
+C00850,2023-02-20,West,Organic Search
+C00851,2023-09-11,West,Paid Ads
+C00852,2023-03-26,North,Organic Search
+C00853,2023-12-29,North,Paid Ads
+C00854,2024-03-15,East,Social Media
+C00855,2024-05-25,North,Paid Ads
+C00856,2023-05-08,Central,Email
+C00857,2023-04-17,North,Referral
+C00858,2023-03-08,East,Paid Ads
+C00859,2024-02-11,South,Organic Search
+C00860,2024-03-26,West,Referral
+C00861,2023-01-21,North,Email
+C00862,2024-08-20,East,Referral
+C00863,2023-02-03,South,Organic Search
+C00864,2023-12-12,Central,Email
+C00865,2024-03-28,North,Organic Search
+C00866,2024-07-09,Central,Social Media
+C00867,2024-03-31,West,Email
+C00868,2024-05-26,South,Organic Search
+C00869,2023-08-05,West,Email
+C00870,2024-06-03,North,Paid Ads
+C00871,2023-02-21,Central,Email
+C00872,2024-07-24,East,Organic Search
+C00873,2023-12-16,South,Email
+C00874,2024-06-05,South,Organic Search
+C00875,2023-10-16,North,Social Media
+C00876,2024-02-15,Central,Paid Ads
+C00877,2023-12-02,North,Paid Ads
+C00878,2024-04-11,West,Organic Search
+C00879,2023-02-22,East,Social Media
+C00880,2023-02-08,Central,Organic Search
+C00881,2023-06-07,South,Paid Ads
+C00882,2023-04-12,East,Organic Search
+C00883,2024-07-10,East,Email
+C00884,2023-05-20,West,Organic Search
+C00885,2024-09-14,North,Organic Search
+C00886,2023-08-03,North,Organic Search
+C00887,2023-04-27,North,Paid Ads
+C00888,2024-05-18,West,Organic Search
+C00889,2024-02-25,North,Paid Ads
+C00890,2023-11-14,East,Referral
+C00891,2023-12-21,North,Social Media
+C00892,2024-04-03,Central,Paid Ads
+C00893,2023-05-26,Central,Organic Search
+C00894,2024-09-27,East,Social Media
+C00895,2024-09-13,South,Organic Search
+C00896,2024-02-19,South,Referral
+C00897,2023-05-08,North,Organic Search
+C00898,2024-03-09,South,Paid Ads
+C00899,2023-02-16,West,Paid Ads
+C00900,2023-01-20,East,Referral
+C00901,2023-06-14,Central,Organic Search
+C00902,2023-10-23,South,Paid Ads
+C00903,2024-07-07,West,Organic Search
+C00904,2024-04-08,East,Social Media
+C00905,2024-04-18,East,Email
+C00906,2023-09-29,South,Paid Ads
+C00907,2023-08-09,East,Paid Ads
+C00908,2023-08-25,East,Email
+C00909,2024-09-22,West,Paid Ads
+C00910,2023-01-26,Central,Paid Ads
+C00911,2024-07-07,South,Paid Ads
+C00912,2024-01-05,North,Social Media
+C00913,2023-10-07,East,Organic Search
+C00914,2024-04-07,East,Referral
+C00915,2023-11-07,North,Paid Ads
+C00916,2024-07-11,West,Organic Search
+C00917,2024-07-28,Central,Referral
+C00918,2023-09-27,Central,Paid Ads
+C00919,2023-06-26,North,Organic Search
+C00920,2024-01-13,Central,Social Media
+C00921,2024-08-05,West,Referral
+C00922,2023-05-15,East,Referral
+C00923,2024-02-02,East,Email
+C00924,2024-02-07,West,Referral
+C00925,2024-04-12,East,Organic Search
+C00926,2023-03-25,South,Paid Ads
+C00927,2024-04-01,East,Referral
+C00928,2024-08-02,East,Paid Ads
+C00929,2023-04-25,North,Social Media
+C00930,2023-06-01,Central,Social Media
+C00931,2024-09-11,West,Paid Ads
+C00932,2023-04-26,West,Email
+C00933,2024-06-29,North,Paid Ads
+C00934,2023-11-11,West,Paid Ads
+C00935,2023-06-07,North,Email
+C00936,2024-07-09,North,Paid Ads
+C00937,2023-10-12,East,Organic Search
+C00938,2023-11-25,South,Paid Ads
+C00939,2023-08-18,East,Referral
+C00940,2024-01-14,North,Social Media
+C00941,2023-04-15,East,Referral
+C00942,2023-09-07,North,Social Media
+C00943,2024-09-10,Central,Organic Search
+C00944,2023-06-14,East,Referral
+C00945,2024-02-23,West,Referral
+C00946,2023-07-27,South,Organic Search
+C00947,2024-05-08,North,Organic Search
+C00948,2023-03-25,Central,Email
+C00949,2024-09-10,South,Referral
+C00950,2023-10-17,East,Referral
+C00951,2023-05-31,West,Referral
+C00952,2023-02-16,North,Paid Ads
+C00953,2023-04-19,West,Social Media
+C00954,2023-11-28,East,Paid Ads
+C00955,2023-08-04,South,Organic Search
+C00956,2024-06-12,North,Social Media
+C00957,2023-10-02,North,Paid Ads
+C00958,2023-06-08,Central,Social Media
+C00959,2024-01-29,West,Paid Ads
+C00960,2024-03-26,South,Paid Ads
+C00961,2023-04-17,North,Organic Search
+C00962,2023-04-17,West,Organic Search
+C00963,2023-01-24,East,Organic Search
+C00964,2024-04-14,South,Organic Search
+C00965,2024-02-28,South,Email
+C00966,2023-10-30,North,Organic Search
+C00967,2024-06-22,West,Organic Search
+C00968,2024-05-29,Central,Social Media
+C00969,2024-01-09,North,Social Media
+C00970,2024-07-07,East,Organic Search
+C00971,2023-05-12,East,Referral
+C00972,2023-03-13,East,Referral
+C00973,2023-06-22,South,Organic Search
+C00974,2023-02-06,West,Organic Search
+C00975,2023-12-05,East,Email
+C00976,2024-08-20,East,Referral
+C00977,2023-01-26,South,Social Media
+C00978,2023-03-19,North,Organic Search
+C00979,2023-10-16,North,Paid Ads
+C00980,2024-08-18,West,Paid Ads
+C00981,2023-07-21,North,Organic Search
+C00982,2023-11-20,West,Paid Ads
+C00983,2023-01-27,South,Social Media
+C00984,2023-04-05,South,Paid Ads
+C00985,2024-09-21,East,Referral
+C00986,2024-09-07,South,Referral
+C00987,2023-01-04,North,Paid Ads
+C00988,2024-08-30,South,Referral
+C00989,2024-02-12,West,Organic Search
+C00990,2024-07-07,West,Referral
+C00991,2023-10-18,South,Organic Search
+C00992,2023-11-25,East,Organic Search
+C00993,2023-11-08,North,Social Media
+C00994,2024-03-01,North,Paid Ads
+C00995,2023-03-31,North,Email
+C00996,2023-01-20,Central,Paid Ads
+C00997,2023-07-16,North,Organic Search
+C00998,2024-03-25,South,Paid Ads
+C00999,2023-05-09,South,Paid Ads
+C01000,2024-03-05,North,Paid Ads
+C01001,2024-09-10,West,Social Media
+C01002,2023-03-01,North,Social Media
+C01003,2024-03-05,North,Referral
+C01004,2023-10-11,West,Email
+C01005,2024-07-07,South,Organic Search
+C01006,2023-04-24,West,Social Media
+C01007,2024-03-17,East,Paid Ads
+C01008,2024-06-18,South,Social Media
+C01009,2024-08-25,West,Paid Ads
+C01010,2024-03-11,North,Email
+C01011,2023-11-14,East,Social Media
+C01012,2024-01-30,East,Email
+C01013,2024-07-08,South,Referral
+C01014,2023-12-31,West,Email
+C01015,2023-01-20,Central,Referral
+C01016,2024-08-16,Central,Paid Ads
+C01017,2024-03-15,West,Organic Search
+C01018,2024-03-07,South,Paid Ads
+C01019,2023-05-18,South,Organic Search
+C01020,2024-02-25,South,Paid Ads
+C01021,2023-09-09,East,Paid Ads
+C01022,2024-02-20,South,Paid Ads
+C01023,2023-03-10,Central,Email
+C01024,2024-02-24,South,Email
+C01025,2024-09-29,South,Organic Search
+C01026,2023-01-31,South,Paid Ads
+C01027,2024-09-15,West,Paid Ads
+C01028,2023-09-17,West,Paid Ads
+C01029,2024-07-09,West,Referral
+C01030,2024-05-14,South,Paid Ads
+C01031,2023-12-28,West,Paid Ads
+C01032,2024-04-16,North,Referral
+C01033,2024-07-14,Central,Referral
+C01034,2023-09-15,East,Organic Search
+C01035,2023-07-28,South,Social Media
+C01036,2024-03-01,East,Paid Ads
+C01037,2024-05-30,West,Organic Search
+C01038,2024-05-01,North,Organic Search
+C01039,2024-05-24,Central,Paid Ads
+C01040,2023-10-05,East,Paid Ads
+C01041,2024-06-05,South,Organic Search
+C01042,2023-03-18,North,Social Media
+C01043,2023-12-14,East,Social Media
+C01044,2023-01-04,East,Organic Search
+C01045,2023-07-27,South,Organic Search
+C01046,2023-08-22,West,Referral
+C01047,2023-09-10,East,Organic Search
+C01048,2024-03-19,Central,Email
+C01049,2023-09-05,East,Social Media
+C01050,2023-10-14,West,Paid Ads
+C01051,2023-06-01,North,Organic Search
+C01052,2023-08-27,South,Organic Search
+C01053,2023-05-25,South,Organic Search
+C01054,2023-02-16,East,Organic Search
+C01055,2024-01-21,Central,Social Media
+C01056,2024-03-02,North,Organic Search
+C01057,2024-01-31,North,Paid Ads
+C01058,2023-10-23,Central,Social Media
+C01059,2023-08-31,North,Organic Search
+C01060,2024-07-04,West,Organic Search
+C01061,2023-11-28,East,Organic Search
+C01062,2023-11-02,West,Organic Search
+C01063,2023-01-17,North,Social Media
+C01064,2023-08-06,North,Paid Ads
+C01065,2023-08-31,East,Referral
+C01066,2023-09-12,Central,Paid Ads
+C01067,2024-01-06,South,Paid Ads
+C01068,2023-12-07,South,Paid Ads
+C01069,2024-01-23,West,Social Media
+C01070,2024-05-02,Central,Organic Search
+C01071,2024-06-02,West,Organic Search
+C01072,2024-04-03,Central,Paid Ads
+C01073,2024-09-01,North,Paid Ads
+C01074,2023-01-12,North,Paid Ads
+C01075,2023-05-05,West,Social Media
+C01076,2023-01-05,West,Paid Ads
+C01077,2024-02-18,South,Social Media
+C01078,2024-07-26,South,Paid Ads
+C01079,2023-06-05,West,Social Media
+C01080,2024-08-14,North,Social Media
+C01081,2023-02-08,South,Paid Ads
+C01082,2024-08-19,East,Social Media
+C01083,2023-08-13,East,Referral
+C01084,2023-03-06,West,Paid Ads
+C01085,2023-11-06,South,Paid Ads
+C01086,2023-06-13,West,Social Media
+C01087,2023-07-01,East,Social Media
+C01088,2023-07-16,East,Organic Search
+C01089,2024-05-27,West,Referral
+C01090,2023-12-10,South,Organic Search
+C01091,2023-07-18,North,Social Media
+C01092,2024-01-25,North,Social Media
+C01093,2024-04-01,South,Email
+C01094,2023-06-23,East,Organic Search
+C01095,2023-09-21,West,Social Media
+C01096,2023-03-19,West,Paid Ads
+C01097,2023-04-26,West,Paid Ads
+C01098,2024-03-10,South,Organic Search
+C01099,2023-04-26,South,Paid Ads
+C01100,2023-12-02,South,Paid Ads
+C01101,2024-03-28,North,Organic Search
+C01102,2023-03-10,North,Social Media
+C01103,2023-12-28,East,Social Media
+C01104,2023-06-13,Central,Social Media
+C01105,2024-09-06,North,Email
+C01106,2023-11-05,North,Paid Ads
+C01107,2024-05-29,West,Email
+C01108,2023-12-18,South,Referral
+C01109,2023-01-28,West,Organic Search
+C01110,2024-02-08,West,Organic Search
+C01111,2024-08-29,Central,Paid Ads
+C01112,2024-01-19,South,Paid Ads
+C01113,2024-06-06,West,Paid Ads
+C01114,2024-07-18,East,Social Media
+C01115,2023-05-26,West,Social Media
+C01116,2023-05-16,East,Paid Ads
+C01117,2024-01-25,North,Organic Search
+C01118,2023-09-20,East,Referral
+C01119,2024-06-19,East,Paid Ads
+C01120,2024-07-28,West,Email
+C01121,2023-08-14,West,Organic Search
+C01122,2023-06-01,West,Email
+C01123,2024-05-12,North,Organic Search
+C01124,2023-06-25,West,Organic Search
+C01125,2024-06-08,East,Organic Search
+C01126,2023-09-28,Central,Social Media
+C01127,2024-03-01,Central,Referral
+C01128,2023-03-02,North,Paid Ads
+C01129,2024-02-03,West,Email
+C01130,2023-10-16,North,Social Media
+C01131,2024-01-10,South,Social Media
+C01132,2023-04-18,East,Referral
+C01133,2024-04-15,North,Organic Search
+C01134,2024-07-04,West,Paid Ads
+C01135,2023-05-19,North,Email
+C01136,2023-03-03,North,Email
+C01137,2023-01-16,East,Email
+C01138,2024-02-14,West,Email
+C01139,2024-01-23,Central,Organic Search
+C01140,2023-12-15,West,Referral
+C01141,2023-05-28,West,Paid Ads
+C01142,2023-09-07,South,Email
+C01143,2024-01-15,North,Paid Ads
+C01144,2023-11-13,North,Paid Ads
+C01145,2024-09-22,East,Paid Ads
+C01146,2023-03-29,West,Paid Ads
+C01147,2024-03-19,South,Organic Search
+C01148,2023-09-15,West,Referral
+C01149,2023-10-01,East,Referral
+C01150,2024-04-02,North,Organic Search
+C01151,2024-03-17,North,Social Media
+C01152,2024-09-24,West,Social Media
+C01153,2023-03-23,West,Paid Ads
+C01154,2023-03-08,Central,Organic Search
+C01155,2024-04-07,North,Referral
+C01156,2024-01-05,Central,Social Media
+C01157,2023-06-24,North,Paid Ads
+C01158,2023-02-20,North,Social Media
+C01159,2023-02-24,Central,Organic Search
+C01160,2024-07-24,South,Paid Ads
+C01161,2023-05-03,West,Organic Search
+C01162,2023-07-26,North,Organic Search
+C01163,2023-05-25,East,Social Media
+C01164,2023-08-15,Central,Email
+C01165,2023-02-14,South,Paid Ads
+C01166,2023-11-28,West,Organic Search
+C01167,2023-02-13,North,Social Media
+C01168,2024-05-25,West,Referral
+C01169,2023-05-30,South,Social Media
+C01170,2023-12-11,North,Referral
+C01171,2024-07-15,South,Paid Ads
+C01172,2024-02-20,North,Social Media
+C01173,2023-12-07,Central,Organic Search
+C01174,2023-07-26,South,Paid Ads
+C01175,2023-08-01,South,Paid Ads
+C01176,2024-03-03,East,Paid Ads
+C01177,2024-09-26,South,Email
+C01178,2024-02-27,West,Referral
+C01179,2023-12-22,Central,Organic Search
+C01180,2024-04-11,East,Organic Search
+C01181,2023-10-24,Central,Paid Ads
+C01182,2023-02-08,East,Organic Search
+C01183,2023-12-25,North,Social Media
+C01184,2024-09-02,West,Email
+C01185,2023-04-22,East,Email
+C01186,2024-03-16,West,Social Media
+C01187,2023-05-09,Central,Referral
+C01188,2023-12-08,East,Paid Ads
+C01189,2023-03-03,Central,Organic Search
+C01190,2023-10-15,West,Paid Ads
+C01191,2024-04-27,East,Paid Ads
+C01192,2023-08-10,West,Social Media
+C01193,2024-02-29,South,Organic Search
+C01194,2024-05-22,Central,Paid Ads
+C01195,2024-08-14,West,Paid Ads
+C01196,2023-05-30,North,Email
+C01197,2023-09-12,South,Paid Ads
+C01198,2023-04-08,West,Social Media
+C01199,2024-09-25,North,Social Media
+C01200,2024-08-14,North,Organic Search
+C01201,2023-12-11,East,Paid Ads
+C01202,2024-06-21,South,Referral
+C01203,2023-11-29,East,Paid Ads
+C01204,2024-02-02,South,Email
+C01205,2023-02-26,North,Organic Search
+C01206,2024-04-26,West,Organic Search
+C01207,2023-03-23,East,Referral
+C01208,2024-06-11,North,Referral
+C01209,2024-05-13,South,Email
+C01210,2024-03-28,East,Social Media
+C01211,2023-01-24,North,Email
+C01212,2023-07-13,North,Referral
+C01213,2023-06-17,North,Referral
+C01214,2023-08-18,West,Paid Ads
+C01215,2023-02-25,West,Paid Ads
+C01216,2024-08-20,West,Email
+C01217,2023-12-20,West,Paid Ads
+C01218,2023-07-14,West,Paid Ads
+C01219,2023-09-11,East,Paid Ads
+C01220,2023-10-13,West,Paid Ads
+C01221,2024-01-19,North,Paid Ads
+C01222,2023-11-26,West,Organic Search
+C01223,2024-08-09,West,Referral
+C01224,2023-11-14,East,Paid Ads
+C01225,2024-09-24,South,Social Media
+C01226,2024-06-27,South,Organic Search
+C01227,2023-05-14,West,Organic Search
+C01228,2024-08-16,West,Organic Search
+C01229,2023-03-16,Central,Social Media
+C01230,2024-06-05,South,Organic Search
+C01231,2023-08-31,West,Email
+C01232,2024-07-14,East,Organic Search
+C01233,2024-07-07,Central,Organic Search
+C01234,2024-05-29,East,Organic Search
+C01235,2024-05-19,East,Organic Search
+C01236,2023-07-14,East,Social Media
+C01237,2023-02-21,West,Referral
+C01238,2023-09-15,Central,Social Media
+C01239,2023-04-21,North,Organic Search
+C01240,2024-03-19,North,Organic Search
+C01241,2023-08-09,Central,Paid Ads
+C01242,2024-09-14,East,Email
+C01243,2024-02-13,West,Organic Search
+C01244,2024-06-08,East,Social Media
+C01245,2023-03-26,North,Paid Ads
+C01246,2024-07-03,West,Organic Search
+C01247,2024-08-11,West,Paid Ads
+C01248,2023-11-07,South,Organic Search
+C01249,2024-01-22,South,Referral
+C01250,2024-05-02,West,Organic Search
+C01251,2023-04-22,North,Social Media
+C01252,2023-11-17,Central,Organic Search
+C01253,2023-09-12,South,Email
+C01254,2023-04-04,East,Organic Search
+C01255,2023-08-23,Central,Referral
+C01256,2023-02-13,West,Referral
+C01257,2023-01-17,South,Email
+C01258,2023-03-28,West,Paid Ads
+C01259,2024-09-06,South,Social Media
+C01260,2023-12-17,South,Paid Ads
+C01261,2024-09-08,Central,Organic Search
+C01262,2023-10-03,West,Paid Ads
+C01263,2023-07-18,West,Organic Search
+C01264,2023-11-19,South,Email
+C01265,2023-10-08,North,Organic Search
+C01266,2023-03-09,North,Social Media
+C01267,2024-02-13,East,Social Media
+C01268,2023-05-18,West,Paid Ads
+C01269,2024-01-31,East,Social Media
+C01270,2024-02-19,West,Organic Search
+C01271,2023-04-07,North,Paid Ads
+C01272,2023-02-09,South,Organic Search
+C01273,2024-05-13,South,Email
+C01274,2023-10-21,East,Social Media
+C01275,2023-02-07,North,Email
+C01276,2024-09-26,Central,Organic Search
+C01277,2023-02-06,South,Organic Search
+C01278,2024-03-19,Central,Organic Search
+C01279,2024-09-19,East,Organic Search
+C01280,2023-06-02,Central,Organic Search
+C01281,2023-04-01,East,Social Media
+C01282,2023-03-19,Central,Organic Search
+C01283,2023-07-13,North,Paid Ads
+C01284,2023-03-06,West,Referral
+C01285,2024-03-17,Central,Social Media
+C01286,2023-02-09,North,Paid Ads
+C01287,2023-11-22,North,Paid Ads
+C01288,2024-09-27,East,Paid Ads
+C01289,2024-06-03,Central,Organic Search
+C01290,2024-01-28,East,Social Media
+C01291,2023-07-15,East,Paid Ads
+C01292,2024-02-03,North,Referral
+C01293,2023-12-03,North,Social Media
+C01294,2023-09-29,West,Social Media
+C01295,2023-03-25,North,Paid Ads
+C01296,2024-07-19,West,Organic Search
+C01297,2023-10-14,Central,Social Media
+C01298,2023-05-05,North,Paid Ads
+C01299,2023-08-23,West,Organic Search
+C01300,2023-09-22,North,Organic Search
+C01301,2024-06-11,West,Organic Search
+C01302,2024-04-13,North,Social Media
+C01303,2024-05-05,West,Organic Search
+C01304,2023-01-08,South,Paid Ads
+C01305,2023-09-23,East,Paid Ads
+C01306,2023-11-04,East,Paid Ads
+C01307,2023-01-13,North,Referral
+C01308,2023-06-15,West,Referral
+C01309,2024-04-30,South,Paid Ads
+C01310,2023-03-29,West,Organic Search
+C01311,2023-12-08,North,Paid Ads
+C01312,2023-05-18,West,Social Media
+C01313,2023-01-08,North,Paid Ads
+C01314,2023-06-03,East,Social Media
+C01315,2024-09-14,South,Organic Search
+C01316,2024-05-26,West,Social Media
+C01317,2024-09-04,South,Organic Search
+C01318,2023-11-08,Central,Social Media
+C01319,2023-03-12,Central,Paid Ads
+C01320,2023-12-16,North,Social Media
+C01321,2023-10-17,West,Organic Search
+C01322,2024-06-22,North,Paid Ads
+C01323,2023-03-04,South,Social Media
+C01324,2023-11-08,West,Organic Search
+C01325,2023-04-06,West,Referral
+C01326,2023-07-27,West,Social Media
+C01327,2024-04-15,South,Social Media
+C01328,2023-10-31,South,Paid Ads
+C01329,2023-08-28,North,Paid Ads
+C01330,2023-09-09,West,Social Media
+C01331,2023-10-21,East,Paid Ads
+C01332,2024-05-15,West,Social Media
+C01333,2024-07-23,South,Paid Ads
+C01334,2024-09-01,South,Organic Search
+C01335,2024-05-17,South,Organic Search
+C01336,2023-07-21,North,Organic Search
+C01337,2024-03-15,South,Paid Ads
+C01338,2023-10-07,West,Social Media
+C01339,2023-06-12,Central,Referral
+C01340,2024-06-20,East,Organic Search
+C01341,2023-01-25,East,Email
+C01342,2024-07-29,North,Paid Ads
+C01343,2023-10-22,Central,Email
+C01344,2024-02-11,North,Social Media
+C01345,2024-02-25,Central,Social Media
+C01346,2024-07-25,East,Organic Search
+C01347,2024-02-11,South,Organic Search
+C01348,2024-01-27,Central,Organic Search
+C01349,2023-02-12,North,Social Media
+C01350,2023-11-27,East,Paid Ads
+C01351,2023-04-06,East,Referral
+C01352,2024-04-15,North,Paid Ads
+C01353,2023-11-23,East,Referral
+C01354,2024-03-09,West,Organic Search
+C01355,2023-01-27,West,Organic Search
+C01356,2023-02-24,North,Paid Ads
+C01357,2024-04-02,Central,Paid Ads
+C01358,2023-02-15,North,Paid Ads
+C01359,2023-02-15,South,Social Media
+C01360,2023-01-08,South,Organic Search
+C01361,2024-09-02,North,Paid Ads
+C01362,2024-04-15,North,Referral
+C01363,2023-08-14,Central,Organic Search
+C01364,2023-07-09,South,Email
+C01365,2023-08-12,North,Email
+C01366,2024-05-09,North,Organic Search
+C01367,2024-02-26,West,Organic Search
+C01368,2023-04-29,Central,Paid Ads
+C01369,2023-04-22,South,Social Media
+C01370,2023-03-04,North,Social Media
+C01371,2024-02-26,South,Social Media
+C01372,2024-05-02,North,Social Media
+C01373,2023-06-19,North,Organic Search
+C01374,2023-01-14,East,Referral
+C01375,2023-02-22,South,Social Media
+C01376,2024-09-09,East,Paid Ads
+C01377,2023-07-08,South,Referral
+C01378,2024-05-05,Central,Social Media
+C01379,2024-02-03,Central,Organic Search
+C01380,2023-09-01,East,Paid Ads
+C01381,2023-05-12,South,Paid Ads
+C01382,2023-03-19,South,Organic Search
+C01383,2024-01-28,South,Email
+C01384,2024-05-09,West,Organic Search
+C01385,2024-02-15,East,Social Media
+C01386,2023-12-05,Central,Paid Ads
+C01387,2023-01-27,Central,Organic Search
+C01388,2024-09-09,South,Email
+C01389,2024-05-24,East,Referral
+C01390,2023-07-06,North,Paid Ads
+C01391,2024-09-17,North,Organic Search
+C01392,2024-01-20,South,Organic Search
+C01393,2024-01-07,North,Paid Ads
+C01394,2024-04-22,Central,Organic Search
+C01395,2024-06-01,North,Paid Ads
+C01396,2024-02-23,East,Email
+C01397,2023-03-23,West,Paid Ads
+C01398,2023-08-04,West,Referral
+C01399,2024-08-15,South,Social Media
+C01400,2023-05-24,Central,Paid Ads
+C01401,2023-08-26,East,Referral
+C01402,2023-10-03,East,Paid Ads
+C01403,2023-10-08,North,Referral
+C01404,2024-01-27,East,Organic Search
+C01405,2024-08-24,West,Organic Search
+C01406,2023-06-03,West,Referral
+C01407,2023-03-19,West,Social Media
+C01408,2023-05-06,East,Referral
+C01409,2024-07-19,North,Email
+C01410,2024-02-17,North,Organic Search
+C01411,2023-07-02,South,Paid Ads
+C01412,2024-06-04,West,Paid Ads
+C01413,2024-07-03,West,Social Media
+C01414,2024-06-24,South,Referral
+C01415,2024-08-09,East,Organic Search
+C01416,2023-06-10,East,Paid Ads
+C01417,2024-04-26,South,Social Media
+C01418,2023-10-21,South,Organic Search
+C01419,2024-06-21,North,Referral
+C01420,2024-04-09,North,Social Media
+C01421,2024-05-10,North,Email
+C01422,2024-02-23,North,Paid Ads
+C01423,2023-04-24,North,Organic Search
+C01424,2023-12-14,West,Paid Ads
+C01425,2024-09-20,South,Organic Search
+C01426,2024-08-21,Central,Email
+C01427,2023-01-28,North,Organic Search
+C01428,2023-04-16,South,Social Media
+C01429,2023-03-26,South,Paid Ads
+C01430,2024-04-08,North,Paid Ads
+C01431,2024-06-05,West,Organic Search
+C01432,2023-05-17,North,Social Media
+C01433,2023-11-19,Central,Social Media
+C01434,2024-06-20,Central,Organic Search
+C01435,2024-04-12,East,Email
+C01436,2023-12-12,East,Paid Ads
+C01437,2024-01-12,West,Paid Ads
+C01438,2023-11-21,South,Paid Ads
+C01439,2023-07-09,West,Organic Search
+C01440,2023-12-27,North,Email
+C01441,2024-03-15,North,Paid Ads
+C01442,2024-07-11,East,Organic Search
+C01443,2024-02-10,East,Paid Ads
+C01444,2024-04-30,Central,Social Media
+C01445,2023-04-13,North,Paid Ads
+C01446,2023-10-22,West,Social Media
+C01447,2023-01-06,North,Organic Search
+C01448,2023-06-07,South,Organic Search
+C01449,2024-04-08,South,Referral
+C01450,2024-09-24,South,Organic Search
+C01451,2023-03-05,North,Referral
+C01452,2023-09-14,East,Organic Search
+C01453,2024-05-25,West,Referral
+C01454,2023-05-11,East,Paid Ads
+C01455,2023-12-21,East,Social Media
+C01456,2024-04-12,West,Organic Search
+C01457,2024-01-28,West,Organic Search
+C01458,2023-04-30,East,Organic Search
+C01459,2023-08-15,South,Organic Search
+C01460,2024-05-15,Central,Paid Ads
+C01461,2023-12-20,East,Paid Ads
+C01462,2023-01-04,South,Social Media
+C01463,2024-04-30,South,Referral
+C01464,2023-01-23,West,Social Media
+C01465,2024-04-20,North,Social Media
+C01466,2023-05-10,Central,Paid Ads
+C01467,2024-09-03,North,Paid Ads
+C01468,2023-08-23,West,Paid Ads
+C01469,2023-07-28,South,Referral
+C01470,2023-04-05,East,Organic Search
+C01471,2023-07-14,Central,Organic Search
+C01472,2024-07-13,South,Social Media
+C01473,2024-09-27,East,Organic Search
+C01474,2023-08-23,North,Referral
+C01475,2023-10-14,North,Referral
+C01476,2024-04-05,South,Organic Search
+C01477,2024-07-19,West,Organic Search
+C01478,2024-01-14,North,Paid Ads
+C01479,2023-09-07,North,Social Media
+C01480,2023-09-21,South,Organic Search
+C01481,2024-03-19,West,Social Media
+C01482,2023-01-03,West,Social Media
+C01483,2024-01-31,North,Paid Ads
+C01484,2023-08-15,North,Organic Search
+C01485,2024-05-21,Central,Social Media
+C01486,2023-03-01,South,Organic Search
+C01487,2024-01-11,Central,Referral
+C01488,2023-11-03,Central,Paid Ads
+C01489,2024-02-14,West,Paid Ads
+C01490,2023-02-11,North,Referral
+C01491,2024-01-06,West,Referral
+C01492,2023-12-25,West,Paid Ads
+C01493,2023-12-24,East,Organic Search
+C01494,2024-01-21,South,Social Media
+C01495,2024-03-07,South,Paid Ads
+C01496,2024-05-28,North,Organic Search
+C01497,2023-06-22,East,Email
+C01498,2024-06-10,East,Organic Search
+C01499,2023-11-14,South,Organic Search
+C01500,2023-02-19,East,Organic Search
+C01501,2023-02-07,South,Social Media
+C01502,2023-08-02,West,Social Media
+C01503,2024-05-15,Central,Paid Ads
+C01504,2024-03-27,North,Paid Ads
+C01505,2024-05-18,South,Paid Ads
+C01506,2023-11-27,North,Social Media
+C01507,2023-10-08,West,Organic Search
+C01508,2023-04-05,West,Email
+C01509,2023-07-29,Central,Organic Search
+C01510,2023-10-04,South,Email
+C01511,2023-02-26,Central,Organic Search
+C01512,2023-05-21,North,Social Media
+C01513,2024-01-17,West,Organic Search
+C01514,2024-04-14,North,Organic Search
+C01515,2024-09-28,Central,Referral
+C01516,2024-08-18,East,Referral
+C01517,2024-02-14,West,Paid Ads
+C01518,2023-09-26,West,Social Media
+C01519,2024-02-10,North,Paid Ads
+C01520,2024-05-16,North,Referral
+C01521,2023-03-17,Central,Paid Ads
+C01522,2023-09-19,South,Paid Ads
+C01523,2024-06-19,North,Paid Ads
+C01524,2023-09-02,East,Paid Ads
+C01525,2023-12-31,East,Referral
+C01526,2024-01-10,North,Organic Search
+C01527,2023-04-28,South,Organic Search
+C01528,2023-08-20,North,Paid Ads
+C01529,2023-08-02,East,Social Media
+C01530,2023-01-17,Central,Organic Search
+C01531,2023-01-16,Central,Paid Ads
+C01532,2024-06-14,West,Email
+C01533,2023-06-24,North,Organic Search
+C01534,2023-11-27,Central,Social Media
+C01535,2023-07-10,East,Social Media
+C01536,2024-08-23,North,Paid Ads
+C01537,2023-06-15,Central,Email
+C01538,2023-10-02,West,Social Media
+C01539,2024-07-10,West,Paid Ads
+C01540,2024-06-21,West,Paid Ads
+C01541,2023-04-29,North,Social Media
+C01542,2024-05-27,North,Social Media
+C01543,2023-10-20,West,Referral
+C01544,2023-11-05,North,Paid Ads
+C01545,2023-03-27,East,Organic Search
+C01546,2023-02-21,West,Organic Search
+C01547,2024-04-09,West,Organic Search
+C01548,2023-11-13,East,Organic Search
+C01549,2023-10-06,West,Referral
+C01550,2024-04-10,West,Social Media
+C01551,2024-05-03,West,Social Media
+C01552,2023-04-12,South,Social Media
+C01553,2024-01-25,South,Referral
+C01554,2023-03-28,South,Paid Ads
+C01555,2024-04-24,North,Referral
+C01556,2024-02-24,South,Paid Ads
+C01557,2024-09-02,North,Email
+C01558,2023-02-13,East,Social Media
+C01559,2023-02-06,Central,Organic Search
+C01560,2023-06-30,North,Paid Ads
+C01561,2023-06-16,West,Paid Ads
+C01562,2023-06-07,West,Organic Search
+C01563,2024-08-01,North,Social Media
+C01564,2023-06-09,Central,Paid Ads
+C01565,2023-06-23,East,Organic Search
+C01566,2024-04-29,South,Email
+C01567,2023-10-14,West,Social Media
+C01568,2024-05-10,South,Referral
+C01569,2023-02-11,West,Social Media
+C01570,2023-11-08,North,Paid Ads
+C01571,2023-01-22,West,Paid Ads
+C01572,2023-02-09,East,Social Media
+C01573,2024-08-01,West,Email
+C01574,2023-03-30,South,Organic Search
+C01575,2023-12-06,West,Referral
+C01576,2023-09-20,West,Email
+C01577,2023-08-10,East,Social Media
+C01578,2024-07-28,West,Email
+C01579,2023-01-14,East,Paid Ads
+C01580,2024-02-28,Central,Email
+C01581,2024-09-06,East,Social Media
+C01582,2023-12-24,West,Organic Search
+C01583,2024-08-20,West,Email
+C01584,2023-02-03,South,Paid Ads
+C01585,2023-09-25,South,Paid Ads
+C01586,2023-06-15,South,Paid Ads
+C01587,2024-04-11,West,Organic Search
+C01588,2024-09-18,South,Paid Ads
+C01589,2023-06-13,East,Referral
+C01590,2024-02-22,West,Organic Search
+C01591,2023-05-07,South,Organic Search
+C01592,2023-12-27,West,Organic Search
+C01593,2023-10-23,South,Paid Ads
+C01594,2024-09-12,North,Social Media
+C01595,2024-01-24,West,Referral
+C01596,2023-08-11,North,Email
+C01597,2023-03-14,South,Social Media
+C01598,2023-04-07,Central,Organic Search
+C01599,2023-05-24,South,Email
+C01600,2023-06-10,Central,Social Media
+C01601,2024-06-26,Central,Paid Ads
+C01602,2023-12-25,South,Social Media
+C01603,2023-11-30,North,Email
+C01604,2023-03-15,West,Social Media
+C01605,2024-07-02,East,Paid Ads
+C01606,2024-04-06,North,Social Media
+C01607,2023-02-13,West,Organic Search
+C01608,2024-03-27,North,Paid Ads
+C01609,2023-12-13,Central,Paid Ads
+C01610,2023-02-22,North,Organic Search
+C01611,2023-10-20,North,Organic Search
+C01612,2023-11-06,North,Organic Search
+C01613,2023-04-16,Central,Social Media
+C01614,2024-08-26,West,Referral
+C01615,2024-06-26,West,Email
+C01616,2024-03-02,South,Paid Ads
+C01617,2023-10-22,South,Social Media
+C01618,2023-09-20,South,Email
+C01619,2024-02-20,East,Organic Search
+C01620,2023-12-14,East,Social Media
+C01621,2023-02-09,West,Social Media
+C01622,2023-11-23,South,Organic Search
+C01623,2024-05-29,Central,Referral
+C01624,2023-10-20,North,Referral
+C01625,2023-02-03,Central,Organic Search
+C01626,2024-05-16,North,Organic Search
+C01627,2023-05-09,East,Organic Search
+C01628,2023-06-15,South,Paid Ads
+C01629,2023-04-16,East,Paid Ads
+C01630,2023-07-30,East,Paid Ads
+C01631,2024-04-27,East,Organic Search
+C01632,2023-11-28,South,Email
+C01633,2023-05-11,West,Paid Ads
+C01634,2024-07-14,West,Organic Search
+C01635,2024-07-15,West,Paid Ads
+C01636,2024-07-09,South,Paid Ads
+C01637,2023-06-02,West,Paid Ads
+C01638,2023-10-15,East,Organic Search
+C01639,2024-09-20,South,Organic Search
+C01640,2024-05-07,East,Referral
+C01641,2023-01-18,South,Email
+C01642,2023-02-11,North,Paid Ads
+C01643,2023-10-23,North,Paid Ads
+C01644,2024-08-03,North,Social Media
+C01645,2023-12-10,West,Social Media
+C01646,2023-11-14,West,Paid Ads
+C01647,2023-03-09,Central,Email
+C01648,2024-02-24,West,Paid Ads
+C01649,2024-06-08,North,Paid Ads
+C01650,2023-08-31,Central,Social Media
+C01651,2024-05-09,Central,Email
+C01652,2024-09-07,East,Referral
+C01653,2023-05-11,East,Organic Search
+C01654,2023-11-30,Central,Paid Ads
+C01655,2023-07-03,East,Paid Ads
+C01656,2024-05-20,Central,Paid Ads
+C01657,2024-01-04,North,Social Media
+C01658,2024-02-09,North,Referral
+C01659,2024-05-24,East,Social Media
+C01660,2023-09-10,East,Email
+C01661,2024-08-06,West,Organic Search
+C01662,2023-12-07,Central,Referral
+C01663,2023-04-11,South,Social Media
+C01664,2024-03-19,North,Paid Ads
+C01665,2024-05-21,West,Social Media
+C01666,2023-07-22,West,Organic Search
+C01667,2024-06-30,North,Referral
+C01668,2024-08-01,East,Paid Ads
+C01669,2023-06-26,West,Organic Search
+C01670,2024-09-19,West,Social Media
+C01671,2023-03-31,East,Social Media
+C01672,2023-05-09,South,Organic Search
+C01673,2023-04-28,Central,Organic Search
+C01674,2024-07-24,West,Paid Ads
+C01675,2024-02-22,South,Paid Ads
+C01676,2023-04-08,South,Referral
+C01677,2023-10-08,West,Email
+C01678,2024-01-28,South,Paid Ads
+C01679,2023-02-23,North,Social Media
+C01680,2024-07-16,East,Paid Ads
+C01681,2024-05-27,South,Social Media
+C01682,2023-11-19,West,Organic Search
+C01683,2024-09-09,North,Paid Ads
+C01684,2023-09-24,West,Social Media
+C01685,2024-09-19,South,Organic Search
+C01686,2024-03-02,North,Social Media
+C01687,2024-02-09,North,Referral
+C01688,2023-04-16,Central,Paid Ads
+C01689,2024-07-16,Central,Paid Ads
+C01690,2023-09-30,South,Referral
+C01691,2023-04-14,West,Social Media
+C01692,2023-01-09,West,Organic Search
+C01693,2023-12-24,Central,Paid Ads
+C01694,2023-12-03,South,Social Media
+C01695,2024-04-03,West,Paid Ads
+C01696,2024-07-21,North,Organic Search
+C01697,2023-02-20,South,Paid Ads
+C01698,2024-04-11,Central,Referral
+C01699,2023-04-30,East,Social Media
+C01700,2024-07-01,South,Email
+C01701,2024-06-06,North,Social Media
+C01702,2023-12-12,West,Email
+C01703,2024-03-29,West,Organic Search
+C01704,2023-07-20,South,Social Media
+C01705,2023-10-28,Central,Organic Search
+C01706,2024-06-08,North,Social Media
+C01707,2023-10-21,South,Paid Ads
+C01708,2023-08-17,Central,Paid Ads
+C01709,2023-11-12,South,Referral
+C01710,2024-06-12,South,Referral
+C01711,2023-08-02,East,Organic Search
+C01712,2023-04-21,West,Social Media
+C01713,2024-03-30,North,Paid Ads
+C01714,2024-06-10,Central,Paid Ads
+C01715,2023-03-06,West,Referral
+C01716,2023-06-03,North,Paid Ads
+C01717,2023-04-01,West,Email
+C01718,2023-08-10,South,Organic Search
+C01719,2023-10-15,South,Social Media
+C01720,2024-04-22,West,Social Media
+C01721,2024-02-20,Central,Organic Search
+C01722,2024-02-01,North,Paid Ads
+C01723,2023-08-13,East,Referral
+C01724,2024-06-20,East,Social Media
+C01725,2023-10-28,South,Paid Ads
+C01726,2024-09-16,South,Paid Ads
+C01727,2024-02-09,North,Organic Search
+C01728,2023-03-22,West,Organic Search
+C01729,2024-03-07,East,Paid Ads
+C01730,2023-07-27,North,Organic Search
+C01731,2024-03-13,West,Referral
+C01732,2023-02-14,West,Social Media
+C01733,2023-04-22,East,Email
+C01734,2024-06-29,South,Social Media
+C01735,2023-05-25,West,Email
+C01736,2024-06-18,South,Paid Ads
+C01737,2023-06-28,South,Social Media
+C01738,2024-02-15,West,Email
+C01739,2024-03-18,North,Social Media
+C01740,2023-11-24,North,Organic Search
+C01741,2023-07-14,North,Social Media
+C01742,2023-05-16,North,Email
+C01743,2023-01-22,North,Referral
+C01744,2023-07-13,Central,Social Media
+C01745,2024-02-21,South,Social Media
+C01746,2024-08-21,North,Email
+C01747,2024-07-09,South,Organic Search
+C01748,2024-05-03,Central,Social Media
+C01749,2024-05-18,East,Organic Search
+C01750,2024-02-29,South,Social Media
+C01751,2023-06-16,Central,Social Media
+C01752,2024-08-01,South,Organic Search
+C01753,2024-03-03,South,Organic Search
+C01754,2023-12-24,North,Social Media
+C01755,2023-03-12,South,Organic Search
+C01756,2023-10-13,South,Organic Search
+C01757,2023-10-21,West,Referral
+C01758,2024-07-05,South,Paid Ads
+C01759,2023-12-15,East,Paid Ads
+C01760,2023-08-31,North,Email
+C01761,2024-09-15,North,Organic Search
+C01762,2023-03-12,South,Paid Ads
+C01763,2023-09-27,Central,Social Media
+C01764,2023-01-27,South,Social Media
+C01765,2024-04-17,West,Email
+C01766,2024-08-08,South,Email
+C01767,2023-06-28,North,Social Media
+C01768,2024-07-01,North,Organic Search
+C01769,2023-07-06,South,Organic Search
+C01770,2024-08-04,North,Paid Ads
+C01771,2024-04-26,North,Organic Search
+C01772,2024-05-28,West,Social Media
+C01773,2023-01-12,North,Social Media
+C01774,2024-09-06,East,Organic Search
+C01775,2024-04-08,South,Referral
+C01776,2023-07-14,East,Organic Search
+C01777,2024-06-13,East,Paid Ads
+C01778,2023-06-29,South,Social Media
+C01779,2024-07-10,South,Paid Ads
+C01780,2023-03-13,West,Paid Ads
+C01781,2024-03-24,Central,Organic Search
+C01782,2023-12-11,North,Paid Ads
+C01783,2023-03-03,North,Social Media
+C01784,2023-06-04,Central,Email
+C01785,2023-01-08,South,Paid Ads
+C01786,2023-10-27,East,Paid Ads
+C01787,2023-07-12,South,Social Media
+C01788,2024-01-17,North,Email
+C01789,2023-07-09,East,Organic Search
+C01790,2023-07-11,East,Paid Ads
+C01791,2024-04-19,North,Referral
+C01792,2023-01-31,East,Social Media
+C01793,2024-07-30,West,Organic Search
+C01794,2024-06-27,East,Social Media
+C01795,2024-03-02,North,Organic Search
+C01796,2024-01-14,East,Paid Ads
+C01797,2024-07-23,West,Paid Ads
+C01798,2023-04-29,West,Referral
+C01799,2023-02-20,West,Paid Ads
+C01800,2023-06-02,North,Organic Search
+C01801,2024-05-21,West,Organic Search
+C01802,2023-01-23,West,Referral
+C01803,2024-01-07,North,Organic Search
+C01804,2024-09-27,South,Paid Ads
+C01805,2024-06-29,South,Organic Search
+C01806,2023-11-29,West,Social Media
+C01807,2023-02-10,North,Paid Ads
+C01808,2024-06-14,East,Paid Ads
+C01809,2024-01-18,Central,Paid Ads
+C01810,2023-03-15,West,Referral
+C01811,2023-03-01,Central,Paid Ads
+C01812,2024-08-03,Central,Social Media
+C01813,2024-03-02,North,Referral
+C01814,2024-06-13,West,Email
+C01815,2024-07-14,South,Paid Ads
+C01816,2023-12-31,Central,Email
+C01817,2023-11-27,South,Organic Search
+C01818,2023-10-02,Central,Paid Ads
+C01819,2023-07-22,West,Referral
+C01820,2023-10-05,West,Organic Search
+C01821,2024-05-08,North,Organic Search
+C01822,2024-01-20,North,Paid Ads
+C01823,2024-07-23,West,Social Media
+C01824,2023-10-10,North,Paid Ads
+C01825,2024-01-23,West,Social Media
+C01826,2024-02-07,North,Referral
+C01827,2024-01-13,West,Social Media
+C01828,2024-03-24,South,Organic Search
+C01829,2023-06-01,West,Email
+C01830,2023-11-23,West,Organic Search
+C01831,2023-03-08,South,Organic Search
+C01832,2023-09-03,North,Organic Search
+C01833,2023-11-08,North,Paid Ads
+C01834,2024-02-21,East,Organic Search
+C01835,2024-08-29,East,Organic Search
+C01836,2024-01-19,West,Paid Ads
+C01837,2024-04-19,East,Organic Search
+C01838,2023-11-19,East,Social Media
+C01839,2024-02-09,South,Referral
+C01840,2023-02-15,North,Social Media
+C01841,2023-06-12,South,Organic Search
+C01842,2023-08-19,Central,Organic Search
+C01843,2023-10-29,Central,Email
+C01844,2023-01-30,South,Organic Search
+C01845,2023-03-31,East,Referral
+C01846,2023-06-26,West,Organic Search
+C01847,2024-09-11,East,Email
+C01848,2023-07-31,North,Paid Ads
+C01849,2023-11-04,North,Paid Ads
+C01850,2023-05-06,East,Social Media
+C01851,2024-01-25,Central,Social Media
+C01852,2023-06-29,West,Paid Ads
+C01853,2023-05-13,North,Paid Ads
+C01854,2023-11-26,North,Social Media
+C01855,2023-01-04,West,Organic Search
+C01856,2023-01-05,West,Organic Search
+C01857,2023-05-20,West,Paid Ads
+C01858,2023-01-24,West,Organic Search
+C01859,2023-03-10,North,Social Media
+C01860,2023-08-05,West,Organic Search
+C01861,2024-05-27,West,Paid Ads
+C01862,2023-12-31,South,Organic Search
+C01863,2023-11-24,West,Paid Ads
+C01864,2023-07-07,North,Organic Search
+C01865,2024-08-17,North,Organic Search
+C01866,2023-09-11,North,Organic Search
+C01867,2023-02-25,North,Email
+C01868,2024-01-29,South,Organic Search
+C01869,2023-03-14,South,Social Media
+C01870,2023-08-09,East,Organic Search
+C01871,2023-11-20,East,Organic Search
+C01872,2024-07-11,South,Paid Ads
+C01873,2023-11-11,North,Paid Ads
+C01874,2024-03-24,West,Email
+C01875,2024-09-25,South,Email
+C01876,2023-03-25,South,Social Media
+C01877,2023-06-25,Central,Social Media
+C01878,2023-09-09,West,Paid Ads
+C01879,2023-09-27,Central,Paid Ads
+C01880,2023-09-20,East,Email
+C01881,2024-08-02,North,Social Media
+C01882,2024-03-31,West,Paid Ads
+C01883,2024-01-23,North,Organic Search
+C01884,2023-07-17,East,Organic Search
+C01885,2024-06-09,North,Email
+C01886,2024-09-01,West,Paid Ads
+C01887,2024-06-07,North,Paid Ads
+C01888,2023-01-01,Central,Organic Search
+C01889,2024-02-11,Central,Referral
+C01890,2023-02-02,East,Organic Search
+C01891,2023-06-14,West,Referral
+C01892,2023-02-07,West,Organic Search
+C01893,2024-01-21,West,Referral
+C01894,2024-03-14,East,Social Media
+C01895,2023-03-15,West,Organic Search
+C01896,2023-09-02,East,Paid Ads
+C01897,2023-10-19,Central,Paid Ads
+C01898,2023-08-24,East,Organic Search
+C01899,2023-03-19,East,Referral
+C01900,2023-09-25,West,Paid Ads
+C01901,2024-04-24,West,Paid Ads
+C01902,2023-02-15,East,Organic Search
+C01903,2023-02-21,North,Paid Ads
+C01904,2023-08-15,East,Referral
+C01905,2024-08-23,Central,Paid Ads
+C01906,2024-03-02,West,Email
+C01907,2024-03-08,West,Email
+C01908,2023-08-19,North,Organic Search
+C01909,2024-01-14,East,Organic Search
+C01910,2023-01-07,West,Referral
+C01911,2024-02-10,West,Paid Ads
+C01912,2024-08-05,North,Organic Search
+C01913,2024-01-26,Central,Organic Search
+C01914,2024-07-11,East,Social Media
+C01915,2024-04-06,North,Referral
+C01916,2023-03-18,South,Organic Search
+C01917,2024-07-29,South,Organic Search
+C01918,2023-02-12,East,Email
+C01919,2023-12-07,North,Social Media
+C01920,2023-04-01,North,Social Media
+C01921,2023-01-08,West,Social Media
+C01922,2023-09-27,North,Paid Ads
+C01923,2023-07-08,South,Social Media
+C01924,2023-11-07,East,Paid Ads
+C01925,2024-01-04,East,Organic Search
+C01926,2023-01-28,West,Social Media
+C01927,2023-03-20,East,Paid Ads
+C01928,2023-12-23,West,Email
+C01929,2023-08-07,West,Paid Ads
+C01930,2024-04-10,North,Email
+C01931,2024-02-21,North,Email
+C01932,2024-06-23,East,Organic Search
+C01933,2024-03-17,South,Referral
+C01934,2023-10-02,West,Paid Ads
+C01935,2024-03-05,East,Email
+C01936,2023-06-25,South,Paid Ads
+C01937,2023-07-15,North,Social Media
+C01938,2024-05-18,South,Paid Ads
+C01939,2023-10-12,East,Organic Search
+C01940,2024-05-24,East,Organic Search
+C01941,2024-06-08,East,Paid Ads
+C01942,2024-07-01,North,Social Media
+C01943,2024-08-07,West,Social Media
+C01944,2023-10-02,Central,Social Media
+C01945,2023-07-23,South,Organic Search
+C01946,2024-01-07,East,Paid Ads
+C01947,2023-08-25,Central,Organic Search
+C01948,2024-01-19,South,Referral
+C01949,2024-03-26,East,Email
+C01950,2024-03-15,North,Paid Ads
+C01951,2023-08-27,West,Organic Search
+C01952,2023-04-17,North,Organic Search
+C01953,2023-10-02,Central,Social Media
+C01954,2023-04-01,West,Social Media
+C01955,2024-07-21,West,Referral
+C01956,2023-08-09,West,Organic Search
+C01957,2023-04-09,East,Social Media
+C01958,2023-01-17,East,Social Media
+C01959,2024-02-17,Central,Paid Ads
+C01960,2024-02-11,Central,Paid Ads
+C01961,2023-08-06,East,Organic Search
+C01962,2023-02-15,Central,Paid Ads
+C01963,2023-09-19,East,Referral
+C01964,2023-07-18,East,Paid Ads
+C01965,2024-03-08,East,Referral
+C01966,2024-01-22,North,Social Media
+C01967,2023-08-21,North,Organic Search
+C01968,2023-05-20,South,Social Media
+C01969,2024-09-22,East,Paid Ads
+C01970,2023-10-17,South,Paid Ads
+C01971,2024-03-15,East,Organic Search
+C01972,2023-03-31,Central,Paid Ads
+C01973,2023-11-06,South,Organic Search
+C01974,2023-01-18,East,Organic Search
+C01975,2023-11-19,North,Paid Ads
+C01976,2024-09-07,North,Paid Ads
+C01977,2023-09-03,West,Email
+C01978,2023-01-25,East,Paid Ads
+C01979,2023-01-20,West,Social Media
+C01980,2023-09-05,North,Paid Ads
+C01981,2023-04-13,East,Social Media
+C01982,2023-01-15,South,Organic Search
+C01983,2024-04-27,South,Email
+C01984,2023-10-20,North,Paid Ads
+C01985,2023-07-04,North,Referral
+C01986,2024-07-28,South,Paid Ads
+C01987,2023-03-16,North,Organic Search
+C01988,2024-09-01,Central,Social Media
+C01989,2023-07-20,South,Organic Search
+C01990,2024-07-20,North,Paid Ads
+C01991,2024-01-20,North,Organic Search
+C01992,2024-06-11,East,Social Media
+C01993,2024-09-19,North,Email
+C01994,2023-07-04,Central,Paid Ads
+C01995,2024-09-05,Central,Referral
+C01996,2023-09-06,South,Paid Ads
+C01997,2023-09-03,East,Paid Ads
+C01998,2023-08-06,North,Email
+C01999,2023-12-12,West,Referral
+C02000,2023-04-09,South,Referral
+C02001,2023-12-20,South,Organic Search
+C02002,2023-12-12,North,Paid Ads
+C02003,2024-05-01,West,Organic Search
+C02004,2024-06-15,South,Paid Ads
+C02005,2023-10-09,North,Paid Ads
+C02006,2023-07-12,West,Referral
+C02007,2023-06-15,East,Referral
+C02008,2023-05-05,Central,Paid Ads
+C02009,2023-02-06,North,Organic Search
+C02010,2023-08-07,West,Referral
+C02011,2023-06-22,West,Organic Search
+C02012,2024-09-08,North,Social Media
+C02013,2023-12-22,West,Organic Search
+C02014,2023-08-10,East,Paid Ads
+C02015,2024-01-06,Central,Email
+C02016,2023-03-30,North,Organic Search
+C02017,2023-10-11,West,Paid Ads
+C02018,2024-02-04,South,Paid Ads
+C02019,2023-11-08,Central,Email
+C02020,2023-09-14,South,Referral
+C02021,2024-09-26,Central,Organic Search
+C02022,2024-07-15,Central,Organic Search
+C02023,2024-02-02,South,Social Media
+C02024,2023-12-30,West,Paid Ads
+C02025,2024-01-31,Central,Social Media
+C02026,2023-05-09,South,Organic Search
+C02027,2023-09-10,East,Organic Search
+C02028,2023-01-26,East,Social Media
+C02029,2023-10-31,South,Organic Search
+C02030,2023-12-13,North,Referral
+C02031,2023-05-26,South,Organic Search
+C02032,2024-09-07,South,Organic Search
+C02033,2024-08-03,East,Email
+C02034,2024-04-05,North,Paid Ads
+C02035,2023-12-07,Central,Social Media
+C02036,2024-07-09,West,Organic Search
+C02037,2023-03-25,North,Social Media
+C02038,2024-05-19,West,Social Media
+C02039,2023-03-21,West,Paid Ads
+C02040,2024-05-21,Central,Referral
+C02041,2023-06-25,North,Social Media
+C02042,2024-07-13,South,Paid Ads
+C02043,2024-08-25,Central,Paid Ads
+C02044,2023-04-05,Central,Paid Ads
+C02045,2023-10-23,West,Organic Search
+C02046,2024-09-17,West,Paid Ads
+C02047,2023-11-05,North,Paid Ads
+C02048,2024-07-04,East,Paid Ads
+C02049,2024-01-11,South,Social Media
+C02050,2023-08-28,North,Paid Ads
+C02051,2023-07-02,West,Email
+C02052,2023-05-10,North,Organic Search
+C02053,2024-05-01,East,Paid Ads
+C02054,2023-09-04,Central,Referral
+C02055,2023-11-23,North,Paid Ads
+C02056,2023-11-11,Central,Paid Ads
+C02057,2024-01-04,Central,Organic Search
+C02058,2024-07-06,East,Paid Ads
+C02059,2024-09-17,North,Organic Search
+C02060,2023-09-18,South,Email
+C02061,2024-06-11,East,Paid Ads
+C02062,2024-05-02,South,Referral
+C02063,2024-01-01,South,Social Media
+C02064,2024-09-01,Central,Paid Ads
+C02065,2023-05-08,North,Paid Ads
+C02066,2023-03-11,West,Referral
+C02067,2024-06-28,North,Referral
+C02068,2023-10-08,East,Organic Search
+C02069,2024-06-24,Central,Paid Ads
+C02070,2024-07-23,South,Paid Ads
+C02071,2023-02-09,North,Organic Search
+C02072,2024-07-17,West,Social Media
+C02073,2023-10-14,West,Referral
+C02074,2023-11-22,West,Paid Ads
+C02075,2024-02-04,South,Social Media
+C02076,2024-08-14,South,Social Media
+C02077,2023-01-13,Central,Paid Ads
+C02078,2023-11-01,Central,Organic Search
+C02079,2024-03-14,East,Social Media
+C02080,2024-04-06,West,Referral
+C02081,2024-03-17,East,Social Media
+C02082,2023-03-27,East,Organic Search
+C02083,2023-07-11,North,Organic Search
+C02084,2023-08-17,East,Organic Search
+C02085,2024-05-28,East,Paid Ads
+C02086,2023-06-27,North,Social Media
+C02087,2023-05-15,East,Organic Search
+C02088,2024-09-02,West,Referral
+C02089,2023-01-06,West,Paid Ads
+C02090,2024-09-28,West,Social Media
+C02091,2024-03-07,Central,Email
+C02092,2024-06-12,North,Organic Search
+C02093,2023-07-07,East,Email
+C02094,2023-01-10,West,Organic Search
+C02095,2024-04-15,East,Paid Ads
+C02096,2024-06-16,South,Referral
+C02097,2024-04-17,North,Email
+C02098,2023-04-02,Central,Paid Ads
+C02099,2024-04-25,East,Social Media
+C02100,2024-05-05,Central,Social Media
+C02101,2024-02-25,East,Referral
+C02102,2024-05-03,West,Organic Search
+C02103,2024-06-23,West,Referral
+C02104,2024-01-27,West,Paid Ads
+C02105,2023-02-26,South,Paid Ads
+C02106,2023-11-08,East,Paid Ads
+C02107,2023-02-19,West,Paid Ads
+C02108,2023-09-18,South,Email
+C02109,2023-09-17,South,Paid Ads
+C02110,2023-02-12,North,Email
+C02111,2023-08-11,Central,Organic Search
+C02112,2023-03-12,North,Social Media
+C02113,2024-05-30,West,Referral
+C02114,2024-08-27,South,Social Media
+C02115,2023-02-16,South,Social Media
+C02116,2024-09-01,West,Paid Ads
+C02117,2023-11-30,North,Referral
+C02118,2023-07-11,East,Referral
+C02119,2023-02-19,West,Organic Search
+C02120,2023-11-16,West,Referral
+C02121,2024-05-21,North,Paid Ads
+C02122,2024-03-27,Central,Organic Search
+C02123,2023-02-02,West,Referral
+C02124,2023-02-16,Central,Paid Ads
+C02125,2023-09-15,East,Referral
+C02126,2023-07-08,East,Organic Search
+C02127,2023-05-29,Central,Organic Search
+C02128,2023-06-29,Central,Paid Ads
+C02129,2024-05-27,East,Organic Search
+C02130,2024-08-15,South,Social Media
+C02131,2023-09-16,South,Organic Search
+C02132,2024-08-01,South,Paid Ads
+C02133,2023-07-25,South,Organic Search
+C02134,2023-10-31,South,Organic Search
+C02135,2023-05-25,Central,Referral
+C02136,2024-02-13,North,Organic Search
+C02137,2024-09-16,West,Social Media
+C02138,2024-01-21,North,Email
+C02139,2023-08-17,South,Social Media
+C02140,2024-02-18,North,Referral
+C02141,2023-03-20,South,Organic Search
+C02142,2024-07-20,West,Organic Search
+C02143,2023-11-17,Central,Referral
+C02144,2023-10-14,South,Social Media
+C02145,2024-01-09,East,Social Media
+C02146,2024-02-03,East,Social Media
+C02147,2023-02-15,Central,Paid Ads
+C02148,2024-03-11,West,Organic Search
+C02149,2023-06-04,East,Referral
+C02150,2024-03-31,West,Social Media
+C02151,2024-06-08,West,Paid Ads
+C02152,2024-05-27,North,Referral
+C02153,2023-12-19,South,Paid Ads
+C02154,2023-11-28,Central,Organic Search
+C02155,2023-04-02,West,Referral
+C02156,2024-05-09,East,Referral
+C02157,2023-06-23,East,Paid Ads
+C02158,2023-11-13,South,Organic Search
+C02159,2023-07-01,East,Organic Search
+C02160,2023-03-27,West,Social Media
+C02161,2024-02-06,South,Paid Ads
+C02162,2023-02-04,West,Referral
+C02163,2024-04-22,Central,Email
+C02164,2023-07-22,North,Referral
+C02165,2023-01-01,East,Paid Ads
+C02166,2023-11-23,South,Referral
+C02167,2023-01-30,West,Paid Ads
+C02168,2023-06-26,South,Organic Search
+C02169,2024-03-27,West,Organic Search
+C02170,2023-02-09,Central,Paid Ads
+C02171,2024-06-19,South,Email
+C02172,2023-01-03,Central,Organic Search
+C02173,2023-06-07,Central,Organic Search
+C02174,2024-04-17,North,Email
+C02175,2023-07-21,South,Organic Search
+C02176,2023-03-07,Central,Referral
+C02177,2023-08-18,Central,Paid Ads
+C02178,2023-06-22,North,Organic Search
+C02179,2024-06-21,North,Email
+C02180,2023-07-19,North,Organic Search
+C02181,2024-05-18,Central,Paid Ads
+C02182,2024-07-23,North,Organic Search
+C02183,2023-10-04,East,Organic Search
+C02184,2024-08-03,West,Organic Search
+C02185,2023-08-29,North,Organic Search
+C02186,2024-09-07,West,Organic Search
+C02187,2023-02-26,South,Social Media
+C02188,2024-03-14,Central,Paid Ads
+C02189,2023-11-12,South,Paid Ads
+C02190,2023-09-05,West,Paid Ads
+C02191,2024-02-08,West,Email
+C02192,2024-03-25,South,Email
+C02193,2023-01-03,North,Social Media
+C02194,2023-04-17,South,Referral
+C02195,2024-03-30,South,Paid Ads
+C02196,2024-03-01,West,Paid Ads
+C02197,2024-09-08,West,Social Media
+C02198,2024-04-30,East,Social Media
+C02199,2024-08-29,West,Paid Ads
+C02200,2024-03-24,West,Paid Ads
+C02201,2023-07-10,West,Email
+C02202,2023-03-09,East,Referral
+C02203,2024-05-13,South,Paid Ads
+C02204,2024-02-15,South,Social Media
+C02205,2023-01-31,East,Organic Search
+C02206,2023-08-18,East,Organic Search
+C02207,2024-09-02,East,Paid Ads
+C02208,2023-11-16,North,Paid Ads
+C02209,2023-10-04,West,Organic Search
+C02210,2023-10-20,North,Referral
+C02211,2023-05-14,North,Paid Ads
+C02212,2023-08-24,South,Social Media
+C02213,2023-08-24,South,Organic Search
+C02214,2023-02-03,East,Organic Search
+C02215,2024-05-04,South,Referral
+C02216,2023-09-23,East,Social Media
+C02217,2024-06-08,East,Email
+C02218,2024-06-26,North,Email
+C02219,2023-05-16,North,Paid Ads
+C02220,2024-02-24,Central,Organic Search
+C02221,2023-10-29,East,Referral
+C02222,2024-07-15,South,Email
+C02223,2023-05-18,North,Social Media
+C02224,2024-03-08,East,Referral
+C02225,2024-01-23,East,Referral
+C02226,2023-07-08,East,Paid Ads
+C02227,2023-03-29,West,Paid Ads
+C02228,2024-02-20,North,Referral
+C02229,2024-04-16,South,Social Media
+C02230,2023-07-21,West,Organic Search
+C02231,2024-02-16,Central,Paid Ads
+C02232,2023-09-10,North,Organic Search
+C02233,2024-03-31,East,Organic Search
+C02234,2023-05-08,North,Email
+C02235,2024-07-21,North,Organic Search
+C02236,2023-07-03,South,Organic Search
+C02237,2023-08-23,North,Paid Ads
+C02238,2023-02-07,West,Social Media
+C02239,2023-03-13,East,Paid Ads
+C02240,2023-11-26,North,Organic Search
+C02241,2023-06-20,North,Organic Search
+C02242,2024-06-17,West,Organic Search
+C02243,2023-01-10,North,Paid Ads
+C02244,2023-08-30,West,Organic Search
+C02245,2023-08-04,South,Email
+C02246,2023-01-13,East,Paid Ads
+C02247,2023-03-21,South,Organic Search
+C02248,2023-09-21,North,Social Media
+C02249,2023-11-11,South,Paid Ads
+C02250,2023-09-15,North,Social Media
+C02251,2023-12-05,East,Organic Search
+C02252,2024-01-15,West,Paid Ads
+C02253,2023-01-07,South,Social Media
+C02254,2023-10-24,North,Email
+C02255,2024-09-06,East,Organic Search
+C02256,2023-11-28,West,Paid Ads
+C02257,2024-03-08,Central,Paid Ads
+C02258,2023-07-18,East,Email
+C02259,2024-05-08,East,Email
+C02260,2024-05-08,East,Organic Search
+C02261,2023-11-29,Central,Organic Search
+C02262,2024-09-14,West,Paid Ads
+C02263,2023-03-22,South,Organic Search
+C02264,2023-01-11,South,Paid Ads
+C02265,2024-05-06,South,Organic Search
+C02266,2024-05-29,East,Social Media
+C02267,2023-03-18,West,Email
+C02268,2023-06-19,East,Email
+C02269,2023-01-12,North,Paid Ads
+C02270,2023-07-07,West,Social Media
+C02271,2024-05-08,West,Referral
+C02272,2023-11-27,South,Organic Search
+C02273,2023-08-11,West,Social Media
+C02274,2023-08-26,East,Paid Ads
+C02275,2023-01-01,Central,Organic Search
+C02276,2023-07-11,West,Paid Ads
+C02277,2024-02-17,East,Organic Search
+C02278,2024-09-13,West,Social Media
+C02279,2024-06-24,Central,Organic Search
+C02280,2023-01-16,East,Paid Ads
+C02281,2024-07-27,South,Organic Search
+C02282,2024-05-14,West,Referral
+C02283,2024-05-12,South,Paid Ads
+C02284,2023-10-20,South,Paid Ads
+C02285,2023-09-11,Central,Paid Ads
+C02286,2023-07-13,West,Paid Ads
+C02287,2023-02-11,South,Organic Search
+C02288,2023-05-26,North,Social Media
+C02289,2023-06-07,South,Organic Search
+C02290,2023-11-05,South,Organic Search
+C02291,2024-04-21,North,Social Media
+C02292,2023-10-30,West,Organic Search
+C02293,2023-02-06,South,Paid Ads
+C02294,2024-09-03,East,Paid Ads
+C02295,2024-08-24,South,Paid Ads
+C02296,2024-05-15,Central,Social Media
+C02297,2024-09-24,South,Social Media
+C02298,2023-12-14,North,Social Media
+C02299,2024-09-06,North,Social Media
+C02300,2023-02-18,East,Organic Search
+C02301,2023-08-22,East,Paid Ads
+C02302,2023-05-24,South,Paid Ads
+C02303,2023-05-05,East,Paid Ads
+C02304,2023-03-31,North,Email
+C02305,2024-02-02,East,Referral
+C02306,2024-05-13,East,Organic Search
+C02307,2024-01-04,North,Organic Search
+C02308,2023-04-04,North,Organic Search
+C02309,2024-06-01,North,Organic Search
+C02310,2024-02-10,North,Organic Search
+C02311,2023-09-05,West,Paid Ads
+C02312,2024-03-06,North,Referral
+C02313,2023-06-15,South,Social Media
+C02314,2023-08-09,North,Organic Search
+C02315,2024-08-08,Central,Paid Ads
+C02316,2023-07-05,Central,Paid Ads
+C02317,2023-10-27,South,Referral
+C02318,2024-07-21,South,Referral
+C02319,2024-03-27,North,Email
+C02320,2023-02-09,East,Paid Ads
+C02321,2023-04-04,North,Social Media
+C02322,2023-01-06,West,Organic Search
+C02323,2024-02-07,East,Paid Ads
+C02324,2023-10-13,Central,Organic Search
+C02325,2023-03-27,North,Paid Ads
+C02326,2024-09-03,West,Social Media
+C02327,2023-12-04,West,Organic Search
+C02328,2023-06-04,North,Organic Search
+C02329,2023-11-16,South,Organic Search
+C02330,2024-03-09,North,Organic Search
+C02331,2023-02-18,South,Organic Search
+C02332,2023-06-25,South,Organic Search
+C02333,2024-05-29,East,Organic Search
+C02334,2023-10-21,South,Organic Search
+C02335,2023-12-15,Central,Email
+C02336,2023-10-04,North,Paid Ads
+C02337,2023-01-29,Central,Organic Search
+C02338,2023-04-16,South,Paid Ads
+C02339,2023-10-12,West,Referral
+C02340,2023-05-14,South,Social Media
+C02341,2023-02-01,North,Organic Search
+C02342,2024-06-22,Central,Paid Ads
+C02343,2024-09-18,South,Social Media
+C02344,2024-05-21,West,Social Media
+C02345,2024-06-28,East,Social Media
+C02346,2023-06-04,East,Referral
+C02347,2024-09-04,East,Referral
+C02348,2023-05-06,West,Paid Ads
+C02349,2024-08-30,North,Paid Ads
+C02350,2024-09-26,West,Social Media
+C02351,2024-03-30,Central,Referral
+C02352,2024-09-17,North,Organic Search
+C02353,2023-12-30,North,Email
+C02354,2023-06-15,West,Organic Search
+C02355,2023-10-06,East,Paid Ads
+C02356,2024-01-14,South,Referral
+C02357,2023-02-16,North,Organic Search
+C02358,2024-02-02,East,Paid Ads
+C02359,2024-09-17,North,Organic Search
+C02360,2023-05-02,East,Paid Ads
+C02361,2024-05-20,West,Organic Search
+C02362,2024-08-02,South,Paid Ads
+C02363,2024-08-25,East,Paid Ads
+C02364,2024-09-04,Central,Email
+C02365,2023-11-29,West,Email
+C02366,2024-09-15,West,Organic Search
+C02367,2024-04-28,South,Social Media
+C02368,2023-04-14,West,Organic Search
+C02369,2023-11-01,North,Organic Search
+C02370,2024-04-03,North,Organic Search
+C02371,2023-06-07,North,Email
+C02372,2024-02-13,South,Email
+C02373,2024-03-01,West,Organic Search
+C02374,2023-04-14,South,Organic Search
+C02375,2023-12-27,West,Organic Search
+C02376,2024-05-07,West,Paid Ads
+C02377,2023-11-15,East,Paid Ads
+C02378,2023-01-08,South,Organic Search
+C02379,2023-01-06,East,Social Media
+C02380,2023-08-16,South,Paid Ads
+C02381,2024-08-13,North,Email
+C02382,2023-05-26,Central,Social Media
+C02383,2024-02-09,North,Paid Ads
+C02384,2023-05-22,North,Referral
+C02385,2023-07-25,Central,Referral
+C02386,2024-06-25,South,Organic Search
+C02387,2024-04-10,West,Paid Ads
+C02388,2023-03-02,South,Email
+C02389,2023-10-01,South,Organic Search
+C02390,2023-01-19,South,Organic Search
+C02391,2023-11-03,South,Paid Ads
+C02392,2024-02-27,South,Referral
+C02393,2023-03-17,West,Social Media
+C02394,2023-07-04,East,Email
+C02395,2023-09-11,Central,Paid Ads
+C02396,2024-08-09,North,Organic Search
+C02397,2024-09-25,East,Social Media
+C02398,2023-01-29,East,Social Media
+C02399,2024-04-30,Central,Organic Search
+C02400,2023-08-26,North,Organic Search
+C02401,2023-09-08,East,Organic Search
+C02402,2024-04-26,Central,Social Media
+C02403,2024-08-08,South,Referral
+C02404,2024-08-29,Central,Social Media
+C02405,2024-01-04,North,Email
+C02406,2023-08-16,West,Organic Search
+C02407,2024-05-17,Central,Email
+C02408,2023-06-10,West,Referral
+C02409,2023-12-26,East,Paid Ads
+C02410,2023-08-17,North,Email
+C02411,2024-02-23,Central,Organic Search
+C02412,2023-06-03,East,Referral
+C02413,2023-05-03,North,Referral
+C02414,2024-08-08,West,Social Media
+C02415,2023-03-06,East,Paid Ads
+C02416,2023-11-19,North,Organic Search
+C02417,2023-05-21,North,Paid Ads
+C02418,2023-01-25,North,Paid Ads
+C02419,2023-01-23,East,Referral
+C02420,2023-04-22,West,Social Media
+C02421,2024-07-06,East,Email
+C02422,2023-06-30,West,Organic Search
+C02423,2024-08-29,Central,Referral
+C02424,2024-01-07,West,Email
+C02425,2023-10-06,North,Referral
+C02426,2024-01-06,West,Organic Search
+C02427,2023-11-26,South,Organic Search
+C02428,2024-04-29,East,Organic Search
+C02429,2023-06-30,West,Social Media
+C02430,2023-08-14,South,Social Media
+C02431,2024-07-24,Central,Email
+C02432,2024-08-26,North,Paid Ads
+C02433,2024-07-23,West,Paid Ads
+C02434,2023-09-25,North,Social Media
+C02435,2024-05-12,Central,Referral
+C02436,2023-10-31,North,Email
+C02437,2023-11-14,North,Referral
+C02438,2023-05-11,South,Paid Ads
+C02439,2024-01-13,South,Social Media
+C02440,2023-04-29,North,Referral
+C02441,2023-07-31,East,Paid Ads
+C02442,2024-06-29,East,Organic Search
+C02443,2023-05-13,North,Organic Search
+C02444,2023-02-15,South,Organic Search
+C02445,2023-02-14,West,Social Media
+C02446,2024-08-23,West,Organic Search
+C02447,2023-11-20,West,Organic Search
+C02448,2023-09-19,West,Organic Search
+C02449,2024-06-01,South,Paid Ads
+C02450,2024-06-17,North,Paid Ads
+C02451,2023-07-31,South,Social Media
+C02452,2024-03-18,West,Organic Search
+C02453,2024-05-06,Central,Organic Search
+C02454,2024-02-22,East,Paid Ads
+C02455,2023-04-07,North,Paid Ads
+C02456,2024-07-12,North,Organic Search
+C02457,2023-12-10,South,Organic Search
+C02458,2023-06-30,East,Referral
+C02459,2023-09-29,North,Social Media
+C02460,2023-01-24,Central,Organic Search
+C02461,2023-03-23,South,Organic Search
+C02462,2024-05-03,Central,Email
+C02463,2023-01-01,West,Social Media
+C02464,2023-09-23,West,Paid Ads
+C02465,2023-11-30,West,Social Media
+C02466,2023-02-04,West,Social Media
+C02467,2024-09-12,West,Social Media
+C02468,2023-05-25,West,Paid Ads
+C02469,2023-07-14,East,Paid Ads
+C02470,2023-07-13,Central,Organic Search
+C02471,2023-05-28,West,Email
+C02472,2023-01-01,West,Social Media
+C02473,2024-04-10,Central,Organic Search
+C02474,2024-09-08,North,Email
+C02475,2023-05-24,North,Email
+C02476,2024-02-28,East,Email
+C02477,2024-04-18,East,Referral
+C02478,2024-06-25,West,Email
+C02479,2023-09-27,East,Organic Search
+C02480,2023-07-13,East,Referral
+C02481,2023-07-27,East,Referral
+C02482,2024-03-30,North,Organic Search
+C02483,2024-06-05,West,Organic Search
+C02484,2023-04-26,West,Email
+C02485,2023-08-25,North,Organic Search
+C02486,2024-07-29,East,Referral
+C02487,2024-05-29,East,Organic Search
+C02488,2024-09-20,North,Organic Search
+C02489,2024-04-26,North,Paid Ads
+C02490,2023-09-08,Central,Organic Search
+C02491,2024-01-12,South,Social Media
+C02492,2024-02-26,South,Paid Ads
+C02493,2023-02-20,North,Organic Search
+C02494,2023-12-14,West,Organic Search
+C02495,2024-03-28,West,Paid Ads
+C02496,2023-04-17,West,Organic Search
+C02497,2024-05-13,North,Referral
+C02498,2024-01-08,Central,Paid Ads
+C02499,2024-08-30,South,Organic Search
+C02500,2023-01-28,South,Paid Ads
+C02501,2023-06-19,East,Organic Search
+C02502,2024-01-19,South,Organic Search
+C02503,2023-07-09,Central,Organic Search
+C02504,2024-03-31,Central,Referral
+C02505,2024-04-29,South,Email
+C02506,2023-03-07,Central,Referral
+C02507,2023-11-24,West,Paid Ads
+C02508,2023-11-21,Central,Organic Search
+C02509,2023-08-24,South,Paid Ads
+C02510,2024-08-18,East,Social Media
+C02511,2024-06-11,South,Email
+C02512,2024-03-20,West,Organic Search
+C02513,2024-03-31,North,Organic Search
+C02514,2023-10-22,East,Social Media
+C02515,2024-08-10,South,Referral
+C02516,2024-03-19,South,Referral
+C02517,2024-04-10,West,Social Media
+C02518,2024-07-03,Central,Email
+C02519,2023-06-24,West,Paid Ads
+C02520,2024-05-29,Central,Email
+C02521,2023-05-05,South,Email
+C02522,2023-08-09,East,Referral
+C02523,2023-08-03,East,Paid Ads
+C02524,2024-09-16,North,Organic Search
+C02525,2024-06-30,East,Paid Ads
+C02526,2024-03-23,West,Paid Ads
+C02527,2024-04-08,East,Referral
+C02528,2023-12-25,West,Organic Search
+C02529,2024-08-27,East,Organic Search
+C02530,2023-11-13,North,Social Media
+C02531,2023-08-31,North,Organic Search
+C02532,2023-04-15,East,Paid Ads
+C02533,2024-05-16,South,Paid Ads
+C02534,2024-04-13,North,Social Media
+C02535,2023-09-03,East,Organic Search
+C02536,2023-01-17,East,Referral
+C02537,2024-06-19,South,Paid Ads
+C02538,2023-01-08,West,Email
+C02539,2024-03-24,West,Paid Ads
+C02540,2024-09-11,South,Organic Search
+C02541,2023-10-07,West,Organic Search
+C02542,2023-05-30,West,Organic Search
+C02543,2024-03-25,West,Paid Ads
+C02544,2024-06-05,East,Organic Search
+C02545,2023-12-15,North,Paid Ads
+C02546,2024-09-08,West,Social Media
+C02547,2023-02-02,South,Organic Search
+C02548,2023-11-19,Central,Organic Search
+C02549,2024-04-03,West,Social Media
+C02550,2024-07-04,East,Email
+C02551,2023-04-25,South,Organic Search
+C02552,2024-05-25,North,Organic Search
+C02553,2023-12-19,South,Email
+C02554,2023-09-11,East,Organic Search
+C02555,2023-03-26,South,Email
+C02556,2024-07-06,East,Organic Search
+C02557,2023-04-11,North,Referral
+C02558,2023-07-17,Central,Paid Ads
+C02559,2023-07-05,North,Email
+C02560,2024-07-09,Central,Paid Ads
+C02561,2024-03-05,Central,Social Media
+C02562,2024-05-23,East,Organic Search
+C02563,2023-06-09,West,Organic Search
+C02564,2024-02-03,East,Social Media
+C02565,2023-12-31,West,Paid Ads
+C02566,2024-06-15,South,Email
+C02567,2024-08-01,South,Paid Ads
+C02568,2023-01-08,East,Referral
+C02569,2024-03-06,East,Paid Ads
+C02570,2023-02-03,East,Email
+C02571,2023-12-17,South,Email
+C02572,2023-07-03,South,Paid Ads
+C02573,2023-07-15,North,Referral
+C02574,2023-08-14,North,Referral
+C02575,2024-02-01,South,Organic Search
+C02576,2023-08-02,North,Social Media
+C02577,2024-04-12,North,Organic Search
+C02578,2023-09-16,West,Referral
+C02579,2023-02-13,North,Organic Search
+C02580,2024-05-15,West,Organic Search
+C02581,2023-07-02,South,Paid Ads
+C02582,2023-10-04,Central,Paid Ads
+C02583,2024-03-13,East,Referral
+C02584,2023-08-01,South,Email
+C02585,2023-02-06,East,Paid Ads
+C02586,2023-08-27,South,Organic Search
+C02587,2024-08-25,East,Social Media
+C02588,2024-02-14,North,Paid Ads
+C02589,2024-03-04,Central,Paid Ads
+C02590,2024-02-08,East,Paid Ads
+C02591,2023-05-07,South,Paid Ads
+C02592,2023-09-24,West,Paid Ads
+C02593,2024-04-24,South,Social Media
+C02594,2023-03-06,West,Paid Ads
+C02595,2023-06-27,East,Referral
+C02596,2023-06-26,West,Paid Ads
+C02597,2023-10-03,North,Organic Search
+C02598,2024-09-17,West,Referral
+C02599,2023-02-13,West,Paid Ads
+C02600,2023-11-27,North,Organic Search
+C02601,2023-04-25,North,Social Media
+C02602,2024-09-11,South,Paid Ads
+C02603,2023-03-14,Central,Referral
+C02604,2023-09-15,South,Paid Ads
+C02605,2024-04-15,East,Social Media
+C02606,2024-03-25,North,Organic Search
+C02607,2023-09-27,South,Paid Ads
+C02608,2023-08-10,East,Email
+C02609,2023-09-11,Central,Referral
+C02610,2023-06-18,East,Organic Search
+C02611,2023-05-12,West,Organic Search
+C02612,2023-11-05,East,Paid Ads
+C02613,2023-06-21,North,Social Media
+C02614,2023-07-03,South,Social Media
+C02615,2024-02-24,East,Social Media
+C02616,2024-09-09,Central,Paid Ads
+C02617,2024-01-21,Central,Referral
+C02618,2023-02-19,South,Paid Ads
+C02619,2023-02-18,South,Organic Search
+C02620,2024-08-30,North,Paid Ads
+C02621,2023-07-09,Central,Email
+C02622,2023-02-28,Central,Referral
+C02623,2024-01-18,West,Paid Ads
+C02624,2024-02-02,South,Social Media
+C02625,2024-02-18,East,Email
+C02626,2023-06-20,East,Paid Ads
+C02627,2023-01-10,South,Paid Ads
+C02628,2024-09-07,East,Email
+C02629,2023-06-10,North,Referral
+C02630,2024-03-07,North,Paid Ads
+C02631,2024-03-26,Central,Paid Ads
+C02632,2024-01-25,West,Paid Ads
+C02633,2023-07-19,East,Organic Search
+C02634,2023-06-22,East,Email
+C02635,2024-01-17,South,Paid Ads
+C02636,2024-07-06,West,Referral
+C02637,2024-08-27,West,Organic Search
+C02638,2023-03-09,West,Paid Ads
+C02639,2023-04-09,West,Organic Search
+C02640,2024-08-25,North,Social Media
+C02641,2024-04-14,South,Social Media
+C02642,2024-07-17,East,Social Media
+C02643,2023-05-10,South,Organic Search
+C02644,2024-01-10,West,Organic Search
+C02645,2024-03-23,South,Organic Search
+C02646,2024-03-09,North,Organic Search
+C02647,2023-09-18,South,Social Media
+C02648,2023-01-10,Central,Paid Ads
+C02649,2024-01-07,South,Social Media
+C02650,2023-06-11,West,Paid Ads
+C02651,2023-10-15,East,Organic Search
+C02652,2024-09-02,North,Organic Search
+C02653,2023-09-12,East,Organic Search
+C02654,2024-06-19,West,Referral
+C02655,2023-05-01,East,Social Media
+C02656,2024-03-05,Central,Organic Search
+C02657,2024-09-15,South,Organic Search
+C02658,2023-03-07,North,Referral
+C02659,2023-01-06,Central,Social Media
+C02660,2023-10-04,South,Social Media
+C02661,2023-03-01,East,Paid Ads
+C02662,2024-04-22,West,Organic Search
+C02663,2024-08-06,South,Email
+C02664,2023-10-04,West,Referral
+C02665,2023-06-15,North,Paid Ads
+C02666,2023-10-05,South,Referral
+C02667,2024-04-06,North,Social Media
+C02668,2023-01-06,West,Organic Search
+C02669,2024-01-12,South,Paid Ads
+C02670,2024-01-27,West,Organic Search
+C02671,2024-02-11,Central,Organic Search
+C02672,2023-06-04,East,Social Media
+C02673,2024-03-31,East,Organic Search
+C02674,2023-02-28,East,Referral
+C02675,2023-05-08,South,Email
+C02676,2024-07-13,East,Organic Search
+C02677,2024-04-16,West,Paid Ads
+C02678,2023-01-09,Central,Referral
+C02679,2023-06-08,Central,Referral
+C02680,2023-05-17,Central,Social Media
+C02681,2023-06-22,Central,Paid Ads
+C02682,2023-06-07,East,Paid Ads
+C02683,2023-02-09,West,Social Media
+C02684,2023-10-20,Central,Email
+C02685,2024-04-12,South,Paid Ads
+C02686,2024-01-23,Central,Email
+C02687,2024-03-05,South,Organic Search
+C02688,2023-02-21,West,Email
+C02689,2024-08-30,West,Social Media
+C02690,2024-06-18,Central,Paid Ads
+C02691,2024-05-28,South,Social Media
+C02692,2024-06-09,West,Organic Search
+C02693,2024-08-18,East,Organic Search
+C02694,2023-12-14,South,Organic Search
+C02695,2023-05-08,West,Organic Search
+C02696,2024-01-29,East,Paid Ads
+C02697,2024-04-18,West,Social Media
+C02698,2024-04-15,South,Social Media
+C02699,2023-11-29,East,Organic Search
+C02700,2023-02-13,West,Referral
+C02701,2023-08-25,South,Social Media
+C02702,2024-08-10,North,Email
+C02703,2024-01-08,Central,Social Media
+C02704,2023-12-10,East,Organic Search
+C02705,2023-06-21,West,Paid Ads
+C02706,2023-08-24,South,Social Media
+C02707,2024-07-25,South,Organic Search
+C02708,2024-03-01,South,Organic Search
+C02709,2024-05-17,South,Organic Search
+C02710,2023-10-17,East,Organic Search
+C02711,2024-02-07,East,Paid Ads
+C02712,2023-06-08,East,Paid Ads
+C02713,2024-03-26,North,Organic Search
+C02714,2023-09-30,East,Social Media
+C02715,2023-10-10,North,Social Media
+C02716,2024-02-19,North,Organic Search
+C02717,2024-08-20,Central,Organic Search
+C02718,2023-02-10,West,Organic Search
+C02719,2024-06-10,West,Paid Ads
+C02720,2023-07-06,South,Organic Search
+C02721,2023-10-11,Central,Paid Ads
+C02722,2023-01-14,West,Social Media
+C02723,2023-07-12,West,Paid Ads
+C02724,2023-11-17,South,Organic Search
+C02725,2023-02-05,Central,Paid Ads
+C02726,2023-11-10,West,Social Media
+C02727,2024-08-14,Central,Referral
+C02728,2023-03-09,North,Social Media
+C02729,2024-05-02,South,Paid Ads
+C02730,2023-09-19,South,Paid Ads
+C02731,2024-02-23,South,Paid Ads
+C02732,2023-06-16,Central,Referral
+C02733,2023-04-12,North,Organic Search
+C02734,2023-04-13,North,Email
+C02735,2023-02-14,South,Social Media
+C02736,2023-04-29,North,Social Media
+C02737,2024-02-28,South,Organic Search
+C02738,2024-07-16,West,Social Media
+C02739,2024-06-03,East,Paid Ads
+C02740,2024-03-13,North,Organic Search
+C02741,2023-03-12,East,Organic Search
+C02742,2023-07-04,South,Referral
+C02743,2023-07-17,North,Paid Ads
+C02744,2023-06-09,West,Paid Ads
+C02745,2023-11-25,West,Organic Search
+C02746,2023-12-08,West,Social Media
+C02747,2023-08-16,West,Social Media
+C02748,2023-08-14,North,Social Media
+C02749,2024-06-12,Central,Paid Ads
+C02750,2024-05-18,West,Paid Ads
+C02751,2023-07-16,Central,Social Media
+C02752,2024-08-05,North,Organic Search
+C02753,2024-08-30,Central,Email
+C02754,2023-07-28,West,Social Media
+C02755,2023-08-15,West,Paid Ads
+C02756,2023-11-19,North,Paid Ads
+C02757,2024-08-23,West,Referral
+C02758,2024-07-13,Central,Organic Search
+C02759,2023-03-07,West,Organic Search
+C02760,2023-09-08,East,Social Media
+C02761,2023-12-20,Central,Paid Ads
+C02762,2023-11-17,East,Referral
+C02763,2023-05-04,East,Organic Search
+C02764,2024-07-01,East,Social Media
+C02765,2024-03-07,Central,Organic Search
+C02766,2024-06-18,North,Organic Search
+C02767,2024-07-01,East,Referral
+C02768,2024-04-22,West,Social Media
+C02769,2023-10-08,West,Paid Ads
+C02770,2024-01-25,East,Organic Search
+C02771,2023-04-13,Central,Social Media
+C02772,2024-03-05,Central,Paid Ads
+C02773,2023-04-25,North,Email
+C02774,2024-03-18,South,Email
+C02775,2023-05-27,North,Social Media
+C02776,2023-03-16,South,Paid Ads
+C02777,2023-04-16,East,Paid Ads
+C02778,2023-01-02,Central,Social Media
+C02779,2024-04-03,West,Organic Search
+C02780,2024-04-12,North,Paid Ads
+C02781,2023-11-25,North,Organic Search
+C02782,2023-04-13,East,Organic Search
+C02783,2023-02-23,East,Organic Search
+C02784,2023-01-13,South,Paid Ads
+C02785,2023-04-16,Central,Referral
+C02786,2024-07-22,Central,Paid Ads
+C02787,2023-06-04,South,Paid Ads
+C02788,2023-08-15,Central,Organic Search
+C02789,2023-03-09,South,Paid Ads
+C02790,2023-05-22,West,Organic Search
+C02791,2023-11-28,East,Social Media
+C02792,2024-01-23,North,Email
+C02793,2023-06-06,Central,Organic Search
+C02794,2023-02-06,East,Organic Search
+C02795,2023-09-07,West,Paid Ads
+C02796,2023-05-30,South,Email
+C02797,2023-05-21,North,Social Media
+C02798,2024-09-04,North,Referral
+C02799,2024-01-29,East,Paid Ads
+C02800,2023-12-22,West,Email
+C02801,2023-09-23,South,Organic Search
+C02802,2023-10-01,West,Organic Search
+C02803,2023-12-12,West,Referral
+C02804,2024-03-20,West,Email
+C02805,2024-03-23,East,Organic Search
+C02806,2023-04-20,Central,Organic Search
+C02807,2023-11-16,East,Organic Search
+C02808,2023-09-20,East,Organic Search
+C02809,2024-07-09,North,Organic Search
+C02810,2024-02-07,South,Email
+C02811,2023-12-06,North,Social Media
+C02812,2023-03-15,West,Social Media
+C02813,2024-01-22,South,Social Media
+C02814,2023-03-16,South,Paid Ads
+C02815,2023-08-04,West,Referral
+C02816,2023-04-02,South,Social Media
+C02817,2024-03-17,South,Paid Ads
+C02818,2023-05-12,North,Paid Ads
+C02819,2023-09-08,West,Paid Ads
+C02820,2024-07-25,North,Referral
+C02821,2023-05-11,East,Email
+C02822,2023-11-20,East,Paid Ads
+C02823,2023-09-25,West,Social Media
+C02824,2023-01-12,West,Organic Search
+C02825,2024-05-20,West,Social Media
+C02826,2023-02-14,North,Paid Ads
+C02827,2023-10-30,South,Organic Search
+C02828,2023-12-24,South,Paid Ads
+C02829,2024-02-05,North,Social Media
+C02830,2024-03-15,South,Organic Search
+C02831,2023-06-11,South,Email
+C02832,2023-01-07,East,Organic Search
+C02833,2024-04-06,West,Email
+C02834,2023-12-08,South,Social Media
+C02835,2024-06-17,West,Paid Ads
+C02836,2024-06-08,South,Paid Ads
+C02837,2024-06-22,South,Social Media
+C02838,2023-11-06,East,Social Media
+C02839,2023-08-01,North,Social Media
+C02840,2024-05-20,North,Paid Ads
+C02841,2023-10-15,South,Paid Ads
+C02842,2023-04-28,Central,Email
+C02843,2024-06-29,West,Organic Search
+C02844,2024-07-17,North,Paid Ads
+C02845,2023-10-25,West,Organic Search
+C02846,2023-02-18,West,Social Media
+C02847,2023-09-05,West,Social Media
+C02848,2024-05-27,West,Organic Search
+C02849,2024-07-29,South,Organic Search
+C02850,2023-05-10,South,Organic Search
+C02851,2023-02-12,East,Paid Ads
+C02852,2024-07-13,East,Paid Ads
+C02853,2023-09-06,East,Email
+C02854,2023-12-12,East,Paid Ads
+C02855,2024-09-09,Central,Organic Search
+C02856,2023-02-12,Central,Referral
+C02857,2024-02-18,Central,Paid Ads
+C02858,2023-02-17,West,Social Media
+C02859,2023-08-28,Central,Organic Search
+C02860,2024-05-27,North,Paid Ads
+C02861,2023-10-04,South,Email
+C02862,2024-09-28,East,Social Media
+C02863,2023-12-23,West,Paid Ads
+C02864,2023-07-24,East,Social Media
+C02865,2023-05-21,West,Email
+C02866,2023-08-12,North,Organic Search
+C02867,2023-08-26,South,Paid Ads
+C02868,2023-02-13,West,Email
+C02869,2023-08-24,North,Organic Search
+C02870,2023-10-24,South,Social Media
+C02871,2024-04-06,South,Social Media
+C02872,2024-02-23,South,Social Media
+C02873,2024-03-28,West,Paid Ads
+C02874,2023-01-06,South,Paid Ads
+C02875,2023-05-19,East,Social Media
+C02876,2024-02-27,North,Organic Search
+C02877,2023-11-05,West,Paid Ads
+C02878,2023-01-04,South,Organic Search
+C02879,2024-05-28,West,Organic Search
+C02880,2024-05-08,West,Email
+C02881,2023-12-16,North,Paid Ads
+C02882,2023-02-12,Central,Email
+C02883,2024-05-04,West,Organic Search
+C02884,2024-01-08,East,Social Media
+C02885,2024-05-13,North,Organic Search
+C02886,2024-04-24,Central,Referral
+C02887,2024-05-27,West,Referral
+C02888,2023-11-27,North,Organic Search
+C02889,2023-03-31,South,Email
+C02890,2024-03-04,West,Organic Search
+C02891,2024-01-31,West,Social Media
+C02892,2024-04-18,West,Email
+C02893,2023-04-19,East,Referral
+C02894,2023-05-05,West,Email
+C02895,2024-07-22,South,Paid Ads
+C02896,2024-04-23,North,Organic Search
+C02897,2024-08-02,West,Organic Search
+C02898,2024-04-29,Central,Paid Ads
+C02899,2024-01-16,South,Referral
+C02900,2024-02-22,East,Organic Search
+C02901,2024-07-21,West,Social Media
+C02902,2024-01-05,East,Paid Ads
+C02903,2024-02-08,West,Paid Ads
+C02904,2023-04-10,West,Social Media
+C02905,2023-10-30,North,Paid Ads
+C02906,2024-04-02,Central,Referral
+C02907,2023-06-22,West,Organic Search
+C02908,2023-05-10,Central,Referral
+C02909,2023-07-20,West,Organic Search
+C02910,2023-06-04,Central,Organic Search
+C02911,2023-05-18,North,Social Media
+C02912,2023-09-29,South,Referral
+C02913,2024-08-02,Central,Organic Search
+C02914,2023-11-20,North,Paid Ads
+C02915,2023-04-30,North,Paid Ads
+C02916,2023-02-19,West,Organic Search
+C02917,2024-03-20,West,Referral
+C02918,2023-09-02,North,Social Media
+C02919,2024-06-08,Central,Organic Search
+C02920,2024-02-25,West,Paid Ads
+C02921,2024-05-23,East,Social Media
+C02922,2023-06-23,West,Paid Ads
+C02923,2024-03-17,South,Social Media
+C02924,2023-06-18,North,Organic Search
+C02925,2024-08-22,South,Social Media
+C02926,2024-02-11,East,Organic Search
+C02927,2023-07-27,East,Referral
+C02928,2023-06-21,West,Paid Ads
+C02929,2023-05-02,West,Organic Search
+C02930,2024-03-19,East,Referral
+C02931,2023-05-20,West,Organic Search
+C02932,2024-01-15,North,Paid Ads
+C02933,2023-06-18,North,Paid Ads
+C02934,2024-02-27,Central,Organic Search
+C02935,2024-06-03,North,Email
+C02936,2024-05-11,South,Social Media
+C02937,2024-04-30,West,Organic Search
+C02938,2023-04-30,South,Social Media
+C02939,2023-02-26,Central,Paid Ads
+C02940,2024-03-21,South,Email
+C02941,2023-08-24,North,Paid Ads
+C02942,2023-10-03,South,Paid Ads
+C02943,2023-01-20,East,Paid Ads
+C02944,2023-06-15,South,Paid Ads
+C02945,2023-01-22,East,Paid Ads
+C02946,2024-07-14,Central,Organic Search
+C02947,2023-06-05,Central,Social Media
+C02948,2023-12-22,South,Paid Ads
+C02949,2023-01-25,East,Email
+C02950,2024-03-01,East,Organic Search
+C02951,2023-07-26,Central,Social Media
+C02952,2024-07-26,Central,Email
+C02953,2024-07-20,South,Social Media
+C02954,2023-07-27,West,Referral
+C02955,2024-07-28,South,Referral
+C02956,2024-09-27,North,Paid Ads
+C02957,2024-06-10,North,Social Media
+C02958,2024-06-23,East,Organic Search
+C02959,2023-06-08,East,Paid Ads
+C02960,2024-01-03,North,Organic Search
+C02961,2023-02-12,West,Social Media
+C02962,2023-03-02,South,Paid Ads
+C02963,2024-09-29,East,Paid Ads
+C02964,2023-07-28,South,Organic Search
+C02965,2024-04-22,North,Email
+C02966,2024-05-29,South,Organic Search
+C02967,2024-07-01,South,Organic Search
+C02968,2024-09-28,East,Organic Search
+C02969,2023-06-04,North,Email
+C02970,2023-01-26,East,Email
+C02971,2023-09-20,North,Social Media
+C02972,2023-03-24,West,Referral
+C02973,2023-01-15,West,Organic Search
+C02974,2023-08-18,North,Email
+C02975,2024-05-15,East,Organic Search
+C02976,2023-12-28,North,Organic Search
+C02977,2023-07-19,East,Organic Search
+C02978,2024-02-22,South,Paid Ads
+C02979,2023-05-29,East,Referral
+C02980,2023-01-10,East,Paid Ads
+C02981,2024-05-02,Central,Email
+C02982,2024-02-02,East,Paid Ads
+C02983,2024-05-01,East,Organic Search
+C02984,2023-01-25,South,Paid Ads
+C02985,2024-06-18,Central,Social Media
+C02986,2024-01-31,West,Referral
+C02987,2023-12-26,South,Paid Ads
+C02988,2024-02-03,West,Social Media
+C02989,2024-07-05,East,Organic Search
+C02990,2024-01-10,West,Social Media
+C02991,2024-01-06,West,Email
+C02992,2024-09-24,North,Organic Search
+C02993,2024-04-27,West,Referral
+C02994,2023-10-10,South,Paid Ads
+C02995,2024-03-27,South,Organic Search
+C02996,2023-09-06,South,Email
+C02997,2023-05-27,West,Paid Ads
+C02998,2024-01-16,South,Paid Ads
+C02999,2024-08-15,North,Organic Search
+C03000,2024-08-15,West,Organic Search

@@ -1,0 +1,26 @@
+region,acquisition_channel,total_revenue,unique_customers,revenue_per_customer
+West,Organic Search,14914768.46,202,73835.49
+West,Paid Ads,13132589.1,176,74616.98
+North,Paid Ads,12712785.01,186,68348.31
+South,Paid Ads,12390524.22,188,65907.04
+North,Organic Search,12337082.21,185,66686.93
+East,Organic Search,11253090.42,173,65046.77
+East,Paid Ads,10373683.64,153,67801.85
+South,Organic Search,10041498.48,174,57709.76
+North,Social Media,9574120.22,130,73647.08
+West,Social Media,8839027.84,136,64992.85
+Central,Paid Ads,8501778.7,121,70262.63
+South,Social Media,7920907.62,115,68877.46
+Central,Organic Search,7317825.91,125,58542.61
+East,Social Media,7157413.95,105,68165.85
+West,Referral,6160352.06,91,67696.18
+East,Referral,5529745.03,82,67435.92
+Central,Social Media,5276692.33,73,72283.46
+North,Email,5260588.66,69,76240.42
+South,Email,5095791.48,64,79621.74
+West,Email,4909920.32,67,73282.39
+South,Referral,4591429.16,65,70637.37
+North,Referral,4214995.74,72,58541.61
+East,Email,4010737.31,52,77129.56
+Central,Email,3292878.07,47,70061.24
+Central,Referral,2695137.78,47,57343.36

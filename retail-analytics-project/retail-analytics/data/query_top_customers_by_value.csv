@@ -1,0 +1,21 @@
+customer_id,region,acquisition_channel,total_orders,lifetime_value
+C00278,East,Organic Search,21,474741.18
+C01854,North,Social Media,19,463010.97
+C02071,North,Organic Search,17,443091.29
+C02772,Central,Paid Ads,20,431655.99
+C02812,West,Social Media,26,425842.02
+C02279,Central,Organic Search,18,420356.58
+C00647,West,Social Media,18,414332.05
+C02190,West,Paid Ads,15,413348.43
+C01799,West,Paid Ads,22,406952.38
+C02999,North,Organic Search,17,400877.01
+C02418,North,Paid Ads,14,398428.57
+C02285,Central,Paid Ads,14,384961.24
+C01388,South,Email,21,382611.38
+C01373,North,Organic Search,17,374450.39
+C02545,North,Paid Ads,15,372014.45
+C00745,South,Social Media,14,367885.38
+C00995,North,Email,18,362797.43
+C01028,West,Paid Ads,17,361419.12
+C01405,West,Organic Search,20,360978.76
+C00198,East,Organic Search,18,358692.83

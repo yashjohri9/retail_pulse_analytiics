@@ -1,0 +1,221 @@
+product_id,category,price
+P0001,Fashion,3389.78
+P0002,Grocery,588.89
+P0003,Sports & Fitness,1113.97
+P0004,Beauty & Personal Care,1196.99
+P0005,Electronics,13036.3
+P0006,Electronics,12113.55
+P0007,Electronics,43825.96
+P0008,Books,649.34
+P0009,Beauty & Personal Care,2691.33
+P0010,Beauty & Personal Care,1947.75
+P0011,Electronics,36074.29
+P0012,Grocery,526.51
+P0013,Books,906.67
+P0014,Fashion,2613.83
+P0015,Fashion,1216.64
+P0016,Fashion,3694.52
+P0017,Fashion,1618.63
+P0018,Home & Kitchen,681.09
+P0019,Home & Kitchen,7887.12
+P0020,Fashion,1131.42
+P0021,Beauty & Personal Care,2829.31
+P0022,Electronics,42995.89
+P0023,Fashion,4598.86
+P0024,Fashion,2038.75
+P0025,Home & Kitchen,578.31
+P0026,Sports & Fitness,8375.37
+P0027,Fashion,2311.47
+P0028,Home & Kitchen,11613.16
+P0029,Beauty & Personal Care,2895.32
+P0030,Electronics,38605.91
+P0031,Beauty & Personal Care,988.18
+P0032,Electronics,18251.75
+P0033,Electronics,38524.45
+P0034,Grocery,350.08
+P0035,Grocery,210.02
+P0036,Sports & Fitness,5143.17
+P0037,Fashion,4698.93
+P0038,Electronics,31777.3
+P0039,Beauty & Personal Care,1773.67
+P0040,Home & Kitchen,1526.34
+P0041,Electronics,28252.81
+P0042,Home & Kitchen,11884.61
+P0043,Electronics,7593.65
+P0044,Grocery,541.41
+P0045,Fashion,4422.65
+P0046,Beauty & Personal Care,2260.19
+P0047,Fashion,3574.97
+P0048,Home & Kitchen,8548.52
+P0049,Home & Kitchen,4569.46
+P0050,Fashion,1678.88
+P0051,Grocery,817.89
+P0052,Sports & Fitness,7346.99
+P0053,Grocery,872.72
+P0054,Books,1377.54
+P0055,Beauty & Personal Care,1606.33
+P0056,Grocery,525.44
+P0057,Electronics,36225.84
+P0058,Fashion,3353.83
+P0059,Electronics,32035.56
+P0060,Fashion,4039.23
+P0061,Fashion,4482.03
+P0062,Fashion,1887.58
+P0063,Books,624.82
+P0064,Fashion,740.72
+P0065,Fashion,3016.92
+P0066,Home & Kitchen,815.97
+P0067,Electronics,21753.51
+P0068,Sports & Fitness,5020.01
+P0069,Electronics,13964.54
+P0070,Grocery,610.29
+P0071,Sports & Fitness,564.35
+P0072,Fashion,474.54
+P0073,Electronics,37283.12
+P0074,Sports & Fitness,3432.66
+P0075,Beauty & Personal Care,511.12
+P0076,Sports & Fitness,4842.52
+P0077,Sports & Fitness,6997.94
+P0078,Electronics,10888.21
+P0079,Fashion,3226.59
+P0080,Electronics,5212.61
+P0081,Books,171.35
+P0082,Beauty & Personal Care,1663.36
+P0083,Fashion,2839.99
+P0084,Electronics,29228.2
+P0085,Fashion,3711.63
+P0086,Fashion,4885.5
+P0087,Sports & Fitness,4790.81
+P0088,Beauty & Personal Care,1069.43
+P0089,Books,1212.26
+P0090,Home & Kitchen,3540.92
+P0091,Electronics,20595.26
+P0092,Beauty & Personal Care,372.6
+P0093,Sports & Fitness,519.55
+P0094,Home & Kitchen,11566.68
+P0095,Sports & Fitness,7572.03
+P0096,Home & Kitchen,8473.0
+P0097,Home & Kitchen,5143.26
+P0098,Home & Kitchen,2409.39
+P0099,Electronics,8305.01
+P0100,Electronics,12385.57
+P0101,Electronics,25391.36
+P0102,Beauty & Personal Care,2185.6
+P0103,Fashion,3401.93
+P0104,Home & Kitchen,3646.51
+P0105,Grocery,956.12
+P0106,Fashion,3767.12
+P0107,Fashion,2904.46
+P0108,Sports & Fitness,5620.97
+P0109,Fashion,2271.12
+P0110,Electronics,12276.3
+P0111,Fashion,1972.07
+P0112,Electronics,34466.31
+P0113,Grocery,62.67
+P0114,Sports & Fitness,1308.83
+P0115,Beauty & Personal Care,280.11
+P0116,Books,156.02
+P0117,Sports & Fitness,7741.51
+P0118,Fashion,3606.19
+P0119,Books,762.84
+P0120,Home & Kitchen,1533.97
+P0121,Sports & Fitness,4576.06
+P0122,Books,761.86
+P0123,Fashion,1113.05
+P0124,Electronics,20372.55
+P0125,Fashion,2171.97
+P0126,Home & Kitchen,7543.48
+P0127,Sports & Fitness,5824.31
+P0128,Books,162.43
+P0129,Electronics,17795.65
+P0130,Home & Kitchen,7659.6
+P0131,Fashion,2663.74
+P0132,Fashion,4324.5
+P0133,Electronics,30153.17
+P0134,Fashion,1064.79
+P0135,Grocery,116.04
+P0136,Fashion,3318.37
+P0137,Home & Kitchen,706.56
+P0138,Beauty & Personal Care,1818.46
+P0139,Fashion,4718.08
+P0140,Grocery,595.7
+P0141,Grocery,417.76
+P0142,Fashion,3322.45
+P0143,Home & Kitchen,5715.19
+P0144,Fashion,2863.4
+P0145,Fashion,4723.88
+P0146,Electronics,18295.46
+P0147,Beauty & Personal Care,2888.39
+P0148,Home & Kitchen,10901.97
+P0149,Electronics,10016.91
+P0150,Fashion,625.0
+P0151,Grocery,144.74
+P0152,Fashion,384.64
+P0153,Electronics,5608.27
+P0154,Home & Kitchen,8322.56
+P0155,Grocery,116.63
+P0156,Fashion,1798.19
+P0157,Beauty & Personal Care,2556.89
+P0158,Sports & Fitness,501.47
+P0159,Fashion,4127.0
+P0160,Sports & Fitness,2751.14
+P0161,Fashion,854.37
+P0162,Beauty & Personal Care,2134.7
+P0163,Beauty & Personal Care,1941.49
+P0164,Home & Kitchen,10578.55
+P0165,Electronics,33475.59
+P0166,Books,1223.87
+P0167,Fashion,1624.56
+P0168,Fashion,1132.97
+P0169,Electronics,34151.74
+P0170,Beauty & Personal Care,2448.48
+P0171,Beauty & Personal Care,2971.94
+P0172,Electronics,19448.87
+P0173,Home & Kitchen,4714.78
+P0174,Fashion,3948.14
+P0175,Beauty & Personal Care,1120.29
+P0176,Electronics,41987.94
+P0177,Beauty & Personal Care,2595.48
+P0178,Fashion,2315.27
+P0179,Grocery,762.33
+P0180,Electronics,34322.62
+P0181,Fashion,783.68
+P0182,Electronics,40761.05
+P0183,Grocery,528.99
+P0184,Books,1256.04
+P0185,Fashion,1803.23
+P0186,Beauty & Personal Care,2701.24
+P0187,Sports & Fitness,3685.05
+P0188,Home & Kitchen,524.73
+P0189,Home & Kitchen,10902.34
+P0190,Fashion,728.05
+P0191,Electronics,15390.14
+P0192,Books,1429.09
+P0193,Grocery,952.08
+P0194,Beauty & Personal Care,1783.3
+P0195,Fashion,3268.63
+P0196,Fashion,2406.69
+P0197,Sports & Fitness,2849.93
+P0198,Books,559.13
+P0199,Books,1040.53
+P0200,Sports & Fitness,6844.66
+P0201,Beauty & Personal Care,2405.0
+P0202,Electronics,35848.39
+P0203,Electronics,5467.47
+P0204,Books,791.19
+P0205,Beauty & Personal Care,313.04
+P0206,Electronics,25404.51
+P0207,Electronics,20706.58
+P0208,Beauty & Personal Care,2678.96
+P0209,Electronics,16764.8
+P0210,Electronics,6592.42
+P0211,Home & Kitchen,2057.85
+P0212,Beauty & Personal Care,2319.31
+P0213,Beauty & Personal Care,1910.92
+P0214,Fashion,774.28
+P0215,Beauty & Personal Care,388.7
+P0216,Fashion,3593.55
+P0217,Fashion,640.99
+P0218,Sports & Fitness,7449.18
+P0219,Beauty & Personal Care,2161.79
+P0220,Books,212.89
